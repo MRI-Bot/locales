@@ -32,6 +32,9 @@
     "unavailable": "No disponible",
     "earlyAccess": "Anticipado",
     "enable": "Activar {module}",
-    "disable": "Desactivar {module}"
+    "disable": "Desactivar {module}",
+    "paid": "PRO",
+    "paidHint": "Necesita un plan de pago en este servidor. En Free no se puede activar.",
+    "paidLockedHint": "Instalado, pero bloqueado: el plan de este servidor ya no lo cubre. La configuración se conserva."
   }
 }

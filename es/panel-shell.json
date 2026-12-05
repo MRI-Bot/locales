@@ -130,5 +130,8 @@
     "policy": "Política de cookies",
     "essentialOnly": "Solo esenciales",
     "accept": "Aceptar diagnóstico"
+  },
+  "moduleLock": {
+    "description": "{module} sigue instalado y su configuración está guardada, pero necesita un plan de pago en este servidor. Mientras el servidor esté en Free, esta pestaña queda bloqueada."
   }
 }

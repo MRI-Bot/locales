@@ -57,7 +57,11 @@
     "giftFrom": " from {user}",
     "giftBody": "You received **{plan}**{guild} as a gift{from}! {period}",
     "updateTitle": "📬 Subscription update",
-    "updateBody": "Status: {type}"
+    "updateBody": "Status: {type}",
+    "expiringTrialTitle": "🔔 Your trial ends soon: {plan}",
+    "expiringTrialBody": "Your **{plan}** trial{guild} is valid until {date}. After that, paid modules are turned off, but their settings are kept. To keep using them, subscribe to a plan.",
+    "expiredTrialBody": "Your **{plan}** trial{guild} has ended and paid modules were turned off. Their settings were kept: once you subscribe to a plan, just turn them back on.",
+    "seePlans": "See plans"
   },
   "giveaway": {
     "winners": "🎉 Congratulations {winners}! You won **{prize}**!",

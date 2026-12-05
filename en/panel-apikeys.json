@@ -187,6 +187,10 @@
       "label": "Products: edit",
       "description": "Allows creating, editing, reordering and archiving products and categories. Goes live immediately; delivery can only be copied from another product and is edited in the dashboard."
     },
+    "products_delivery": {
+      "label": "Products: delivery",
+      "description": "Lets the key set the product delivery: a notice to an https address (webhook), a channel message, a DM to the buyer or a license key. Goes live immediately. Role, channel, file and command stay in the dashboard only. Also needs Products: edit."
+    },
     "coupons_read": {
       "label": "Coupons: read",
       "description": "Allows reading the discount coupons."

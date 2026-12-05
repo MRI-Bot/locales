@@ -32,6 +32,9 @@
     "unavailable": "Unavailable",
     "earlyAccess": "Early access",
     "enable": "Enable {module}",
-    "disable": "Disable {module}"
+    "disable": "Disable {module}",
+    "paid": "PRO",
+    "paidHint": "Needs a paid plan on this server. It can't be turned on in Free.",
+    "paidLockedHint": "Installed but locked: this server's plan no longer covers it. Its settings are kept."
   }
 }

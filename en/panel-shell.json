@@ -130,5 +130,8 @@
     "policy": "Cookie Policy",
     "essentialOnly": "Essential only",
     "accept": "Accept diagnostics"
+  },
+  "moduleLock": {
+    "description": "{module} is still installed and its settings are saved, but it needs a paid plan on this server. While the server is on Free, this tab stays locked."
   }
 }
