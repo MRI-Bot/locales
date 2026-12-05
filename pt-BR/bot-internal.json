@@ -57,7 +57,11 @@
     "giftFrom": " de {user}",
     "giftBody": "Você recebeu **{plan}**{guild} de presente{from}! {period}",
     "updateTitle": "📬 Atualização da assinatura",
-    "updateBody": "Status: {type}"
+    "updateBody": "Status: {type}",
+    "expiringTrialTitle": "🔔 Seu teste acaba em breve: {plan}",
+    "expiringTrialBody": "Seu teste do **{plan}**{guild} vale até {date}. Depois disso, os módulos pagos são desativados, mas a configuração fica guardada. Para continuar usando, assine um plano.",
+    "expiredTrialBody": "Seu teste do **{plan}**{guild} terminou e os módulos pagos foram desativados. A configuração ficou guardada: assinando um plano, é só ativá-los de novo.",
+    "seePlans": "Ver os planos"
   },
   "giveaway": {
     "winners": "🎉 Parabéns {winners}! Você ganhou **{prize}**!",

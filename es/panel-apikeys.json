@@ -187,6 +187,10 @@
       "label": "Productos: editar",
       "description": "Permite crear, editar, reordenar y archivar productos y categorías. Se aplica al instante; la entrega solo se puede copiar de otro producto y se edita en el panel."
     },
+    "products_delivery": {
+      "label": "Productos: entrega",
+      "description": "Permite que la clave defina la entrega del producto: aviso a una dirección https (webhook), mensaje en el canal, DM al comprador o clave de licencia. Se aplica al instante. Rol, canal, archivo y comando siguen solo en el panel. También necesita Productos: editar."
+    },
     "coupons_read": {
       "label": "Cupones: leer",
       "description": "Permite leer los cupones de descuento."
