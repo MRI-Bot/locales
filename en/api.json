@@ -328,6 +328,25 @@
     "whitelistTimeLimitMax": "The time limit accepts at most {max} minutes (one day).",
     "whitelistWindowInverted": "The application window closes before it opens — check the dates."
   },
+  "clockinPkg": {
+    "clockDisabled": "This clock is disabled.",
+    "clockNotFound": "Clock not found.",
+    "gameNotInPlan": "Clocking in from the game is not included in this server's plan.",
+    "guildNotFound": "Server not found.",
+    "invalidChannel": "Invalid channel.",
+    "invalidGameJob": "Invalid in-game job name.",
+    "invalidIdleClose": "The idle time must be between {min} and {max} minutes.",
+    "invalidKind": "Invalid clock type.",
+    "invalidMaxSession": "The shift cap must be between {min} and {max} minutes.",
+    "invalidName": "The clock name must have 1 to {max} characters.",
+    "invalidRoles": "Invalid role list (up to {max} roles).",
+    "invalidSource": "Invalid clock-in source.",
+    "invalidWeekday": "Invalid day of the week.",
+    "missingFields": "Enter the clock name and type.",
+    "noRole": "You don't have a role that clocks in on this clock.",
+    "reportsNotInPlan": "The periodic report is not included in this server's plan.",
+    "wrongSource": "{source, select, game {This clock is punched by the in-game shift.} other {This clock is punched on Discord.}}"
+  },
   "common": {
     "apiKeyNotFound": "API key not found.",
     "botFailed": "Bot engine responded {status} at {path}.",
