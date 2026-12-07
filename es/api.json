@@ -328,6 +328,25 @@
     "whitelistTimeLimitMax": "El plazo acepta como máximo {max} minutos (un día).",
     "whitelistWindowInverted": "La ventana de inscripciones cierra antes de abrir; revisa las fechas."
   },
+  "clockinPkg": {
+    "clockDisabled": "Este reloj está desactivado.",
+    "clockNotFound": "Reloj no encontrado.",
+    "gameNotInPlan": "El fichaje desde el juego no está incluido en el plan de este servidor.",
+    "guildNotFound": "Servidor no encontrado.",
+    "invalidChannel": "Canal no válido.",
+    "invalidGameJob": "Nombre del empleo en el juego no válido.",
+    "invalidIdleClose": "El tiempo sin actividad debe estar entre {min} y {max} minutos.",
+    "invalidKind": "Tipo de reloj no válido.",
+    "invalidMaxSession": "El tope del turno debe estar entre {min} y {max} minutos.",
+    "invalidName": "El nombre del reloj debe tener de 1 a {max} caracteres.",
+    "invalidRoles": "Lista de roles no válida (hasta {max} roles).",
+    "invalidSource": "Origen del fichaje no válido.",
+    "invalidWeekday": "Día de la semana no válido.",
+    "missingFields": "Indica el nombre y el tipo del reloj.",
+    "noRole": "No tienes un rol que fiche en este reloj.",
+    "reportsNotInPlan": "El informe periódico no está incluido en el plan de este servidor.",
+    "wrongSource": "{source, select, game {Este fichaje se hace con el turno en el juego.} other {Este fichaje se hace en Discord.}}"
+  },
   "common": {
     "apiKeyNotFound": "Clave de API no encontrada.",
     "botFailed": "El bot engine respondió {status} en {path}.",

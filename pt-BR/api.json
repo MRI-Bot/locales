@@ -328,6 +328,25 @@
     "whitelistTimeLimitMax": "O prazo aceita no máximo {max} minutos (um dia).",
     "whitelistWindowInverted": "A janela de inscrições fecha antes de abrir — confira as datas."
   },
+  "clockinPkg": {
+    "clockDisabled": "Este relógio está desativado.",
+    "clockNotFound": "Relógio não encontrado.",
+    "gameNotInPlan": "O ponto vindo do jogo não está incluído no plano deste servidor.",
+    "guildNotFound": "Servidor não encontrado.",
+    "invalidChannel": "Canal inválido.",
+    "invalidGameJob": "Nome do emprego no jogo inválido.",
+    "invalidIdleClose": "O tempo sem atividade precisa ficar entre {min} e {max} minutos.",
+    "invalidKind": "Tipo de relógio inválido.",
+    "invalidMaxSession": "O teto do turno precisa ficar entre {min} e {max} minutos.",
+    "invalidName": "O nome do relógio precisa ter de 1 a {max} caracteres.",
+    "invalidRoles": "Lista de cargos inválida (até {max} cargos).",
+    "invalidSource": "Origem do ponto inválida.",
+    "invalidWeekday": "Dia da semana inválido.",
+    "missingFields": "Informe o nome e o tipo do relógio.",
+    "noRole": "Você não tem um cargo que bate ponto neste relógio.",
+    "reportsNotInPlan": "O relatório periódico não está incluído no plano deste servidor.",
+    "wrongSource": "{source, select, game {Este ponto é batido pelo turno no jogo.} other {Este ponto é batido pelo Discord.}}"
+  },
   "common": {
     "apiKeyNotFound": "API Key não encontrada.",
     "botFailed": "Bot engine respondeu {status} em {path}.",
