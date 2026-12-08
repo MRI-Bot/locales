@@ -104,6 +104,9 @@
     "memberDiscountNone": "Sin descuento por rol",
     "memberDiscountPercent": "Porcentaje de descuento",
     "memberDiscountHint": "Quien tiene el rol paga menos en la suscripción y en los paquetes, sobre el precio del plan. Cuenta quien recibe: en un regalo, el rol de quien lo recibe. Quien ya está suscrito con tarjeta sigue con el monto que autorizó.",
+    "monthsPicker": "Meses sueltos a elección",
+    "monthsPickerHint": "La persona elige de 1 hasta el máximo de meses y paga el valor mensual por los meses. Reemplaza los paquetes.",
+    "monthsPickerMax": "Hasta cuántos meses",
     "create": "Crear plan"
   },
   "section": {

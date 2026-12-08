@@ -1550,6 +1550,8 @@
     "invalidTrigger": "Invalid trigger: \"{trigger}\". Use ''activate'' or ''cancel''.",
     "memberDiscountPercent": "The role discount goes from {min}% to {max}%.",
     "memberDiscountRole": "Choose the role that gets the discount.",
+    "prepaidMonthsMaxRange": "One-off months go from 1 to {max}.",
+    "prepaidMonthsMaxUnit": "One-off months only work on a plan billed monthly.",
     "memberDiscountUnavailable": "We could not check your roles right now. Try again in a moment.",
     "memberHasRecurring": "This member already has an active recurring subscription on Mercado Pago. Cancel the recurrence before granting a manual period — otherwise they'd be charged twice.",
     "monthsRange": "Months must be 1-{max}, or lifetime.",

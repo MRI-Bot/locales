@@ -385,6 +385,8 @@
       "mpHint": "Se renueva cada mes, tarjeta o saldo"
     },
     "payMp": "Pagar con Mercado Pago",
+    "monthsLess": "Un mes menos",
+    "monthsMore": "Un mes más",
     "donationRequired": "Marca la casilla de arriba para continuar"
   },
   "pix": {

@@ -385,6 +385,8 @@
       "mpHint": "Renews every month, card or balance"
     },
     "payMp": "Pay with Mercado Pago",
+    "monthsLess": "One month less",
+    "monthsMore": "One month more",
     "donationRequired": "Tick the box above to continue"
   },
   "pix": {

@@ -104,6 +104,9 @@
     "memberDiscountNone": "No role discount",
     "memberDiscountPercent": "Discount percent",
     "memberDiscountHint": "Members with the role pay less for the subscription and the packages, on top of the plan price. It goes by who receives: in a gift, the role of the person who gets it. Card subscribers keep the amount they authorized.",
+    "monthsPicker": "Pick any number of months",
+    "monthsPickerHint": "People pick from 1 up to the max months and pay the monthly price times the months. Replaces the packages.",
+    "monthsPickerMax": "Up to how many months",
     "create": "Create plan"
   },
   "section": {
