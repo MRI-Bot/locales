@@ -1574,6 +1574,8 @@
     "planNotFound": "Plano não encontrado.",
     "planNotFoundOrDisabled": "Plano não encontrado ou desativado.",
     "planUnavailable": "Plano não disponível.",
+    "prepaidMonthsMaxRange": "Os meses avulsos vão de 1 a {max}.",
+    "prepaidMonthsMaxUnit": "Meses avulsos só valem em plano cobrado por mês.",
     "prepaidPackagesNotList": "prepaidPackages deve ser uma lista.",
     "priceRange": "priceCents deve ser inteiro entre {min} e {max}.",
     "purchaseNotApproved": "Compra ainda não foi aprovada.",

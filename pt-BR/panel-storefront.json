@@ -385,6 +385,8 @@
       "mpHint": "Renova todo mês, no cartão ou saldo"
     },
     "payMp": "Pagar no Mercado Pago",
+    "monthsLess": "Menos um mês",
+    "monthsMore": "Mais um mês",
     "donationRequired": "Marque a caixa acima pra continuar"
   },
   "pix": {

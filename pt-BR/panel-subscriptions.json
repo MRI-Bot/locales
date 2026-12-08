@@ -104,6 +104,9 @@
     "memberDiscountNone": "Sem desconto por cargo",
     "memberDiscountPercent": "Percentual de desconto",
     "memberDiscountHint": "Quem tem o cargo paga menos na assinatura e nos pacotes, por cima do preço do plano. Vale pra quem recebe: num presente, o cargo de quem ganha. Quem já assina no cartão continua no valor que autorizou.",
+    "monthsPicker": "Meses avulsos à escolha",
+    "monthsPickerHint": "A pessoa escolhe de 1 até o máximo de meses e paga o valor mensal vezes os meses. Substitui os pacotes.",
+    "monthsPickerMax": "Até quantos meses",
     "create": "Criar plano"
   },
   "section": {

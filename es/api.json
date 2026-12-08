@@ -1550,6 +1550,8 @@
     "invalidTrigger": "Disparador no válido: \"{trigger}\". Usa ''activate'' o ''cancel''.",
     "memberDiscountPercent": "El descuento del rol va de {min}% a {max}%.",
     "memberDiscountRole": "Elige el rol que recibe el descuento.",
+    "prepaidMonthsMaxRange": "Los meses sueltos van de 1 a {max}.",
+    "prepaidMonthsMaxUnit": "Los meses sueltos solo valen en un plan cobrado por mes.",
     "memberDiscountUnavailable": "No pudimos revisar tus roles ahora. Intenta de nuevo en un momento.",
     "memberHasRecurring": "Este miembro ya tiene una suscripción recurrente activa en Mercado Pago. Cancela la recurrencia antes de conceder un período manual — si no, se le cobraría dos veces.",
     "monthsRange": "Los meses deben ser 1-{max}, o vitalicio.",
