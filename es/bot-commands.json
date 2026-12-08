@@ -807,6 +807,46 @@
     "name": "encuesta",
     "description": "Abre el menú de encuestas (admin)."
   },
+  "ponto": {
+    "name": "fichaje",
+    "description": "Fichaje: entra y sal de servicio y consulta tus horas.",
+    "options": {
+      "entrar": {
+        "name": "entrar",
+        "description": "Entra en servicio.",
+        "options": {
+          "relogio": {
+            "name": "reloj",
+            "description": "Reloj en el que vas a entrar"
+          }
+        }
+      },
+      "sair": {
+        "name": "salir",
+        "description": "Sale de servicio.",
+        "options": {
+          "relogio": {
+            "name": "reloj",
+            "description": "Reloj del turno que vas a cerrar"
+          }
+        }
+      },
+      "status": {
+        "name": "estado",
+        "description": "Muestra si estás en servicio y desde cuándo."
+      },
+      "horas": {
+        "name": "horas",
+        "description": "Muestra tus horas de hoy, de la semana y de los últimos 30 días.",
+        "options": {
+          "relogio": {
+            "name": "reloj",
+            "description": "Reloj cuyas horas quieres ver"
+          }
+        }
+      }
+    }
+  },
   "prune": {
     "name": "prune",
     "description": "Borra los últimos N mensajes (hasta 500; incluso de >14d) — filtra por usuario/regex",

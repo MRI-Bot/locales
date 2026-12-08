@@ -1,0 +1,91 @@
+{
+  "duration": {
+    "lessThanMinute": "less than 1 min",
+    "minutes": "{m} min",
+    "hoursMinutes": "{h} h {m} min"
+  },
+  "panel": {
+    "title": "Time Clock · {clock}",
+    "description": "Use the buttons below to go on and off duty. Every shift is logged with its start, end and total time.",
+    "descriptionGame": "Shifts on this clock start and end in the game. Use the button below to see your hours.",
+    "onDuty": "On duty now · {count}",
+    "nobody": "Nobody is on duty right now.",
+    "line": "{member} since {since} · {elapsed}",
+    "lineTicket": "{member} since {since} · {elapsed} · opened by a ticket",
+    "more": "{count, plural, one {and # more member} other {and # more members}}",
+    "footer": "An open shift closes by itself after {hours} h · Updated",
+    "buttonIn": "Go on duty",
+    "buttonOut": "Go off duty",
+    "buttonHours": "My hours"
+  },
+  "log": {
+    "title": "Shift Log",
+    "member": "Member",
+    "clock": "Clock",
+    "status": "Status",
+    "start": "Start",
+    "end": "End",
+    "total": "Total time",
+    "note": "Note",
+    "pending": "—",
+    "statusOpen": "On duty",
+    "statusClosed": "Finished",
+    "statusIdle": "Closed for inactivity",
+    "statusTimeout": "Closed at the {hours} h limit",
+    "statusSwitch": "Switched clocks",
+    "statusRoleLost": "Closed: lost the clock role",
+    "statusAdmin": "Ended by an admin",
+    "statusVoided": "Voided",
+    "originButton": "Source: panel button",
+    "originCommand": "Source: command",
+    "originTicket": "Source: ticket",
+    "originGame": "Source: in-game shift",
+    "originAdmin": "Source: admin",
+    "originOther": "Source: other",
+    "autoIdle": "Closed automatically: no ticket activity",
+    "autoTimeout": "Closed automatically: shift limit reached",
+    "edited": "Times adjusted by an admin"
+  },
+  "reply": {
+    "guildOnly": "The time clock only works inside a server.",
+    "invalid": "This button is no longer valid. Use the time clock panel again.",
+    "opened": "Clocked in at {time}. Have a good shift.",
+    "switched": "Clock switched: you went on duty at {clock} at {time}. Have a good shift.",
+    "alreadyOpen": "You have been on duty since {time}.",
+    "otherOpen": "You are on duty at {other} since {time}. To go on duty at {clock}, switch clocks: the current shift closes and the new one opens at the same moment.",
+    "switchButton": "Switch clocks",
+    "closed": "Clocked out. You were on duty for {duration}, from {start} to {end}.",
+    "notOpen": "You are not on duty at {clock}.",
+    "notOpenAny": "You are not on duty.",
+    "error": "The time clock could not be updated right now. Try again in a moment."
+  },
+  "hours": {
+    "title": "Your hours · {clock}",
+    "titleAll": "Your hours",
+    "today": "Today",
+    "week": "This week",
+    "month": "Last 30 days",
+    "withShifts": "{duration} · {shifts, plural, one {# shift} other {# shifts}}",
+    "clockLine": "Today: {today} · This week: {week} · Last 30 days: {month}",
+    "onDutySince": "On duty since {time}.",
+    "autoClosed": "{count, plural, one {# shift this week was closed automatically.} other {# shifts this week were closed automatically.}}",
+    "empty": "You have no hours logged in this server yet."
+  },
+  "command": {
+    "noClocks": "No time clock is available to you in this server.",
+    "clockNotFound": "Clock not found, or you do not have one of its roles.",
+    "chooseClock": "You can clock in on more than one clock. Pick one in the command option: {clocks}.",
+    "chooseOpen": "You are on duty on more than one clock. Pick which one to close in the command option: {clocks}.",
+    "statusHeader": "You are on duty:",
+    "statusLine": "{clock}: since {since} · {elapsed}"
+  },
+  "report": {
+    "title": "Clock in report",
+    "period": "Hours from {from} to {to}.",
+    "empty": "Nobody clocked in during this period.",
+    "clockTotal": "{total} · {members, plural, one {# member} other {# members}}",
+    "line": "{position}. {member} · {duration} · {shifts, plural, one {# shift} other {# shifts}}",
+    "more": "{count, plural, one {and # more member} other {and # more members}}",
+    "footer": "Weekly report · voided shifts are not counted"
+  }
+}

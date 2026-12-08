@@ -807,6 +807,46 @@
     "name": "poll",
     "description": "Opens the polls menu (admin)."
   },
+  "ponto": {
+    "name": "timeclock",
+    "description": "Time clock: go on and off duty and see your hours.",
+    "options": {
+      "entrar": {
+        "name": "in",
+        "description": "Goes on duty.",
+        "options": {
+          "relogio": {
+            "name": "clock",
+            "description": "Clock you are going on duty at"
+          }
+        }
+      },
+      "sair": {
+        "name": "out",
+        "description": "Goes off duty.",
+        "options": {
+          "relogio": {
+            "name": "clock",
+            "description": "Clock of the shift you are closing"
+          }
+        }
+      },
+      "status": {
+        "name": "status",
+        "description": "Shows whether you are on duty and since when."
+      },
+      "horas": {
+        "name": "hours",
+        "description": "Shows your hours for today, this week and the last 30 days.",
+        "options": {
+          "relogio": {
+            "name": "clock",
+            "description": "Clock whose hours you want to see"
+          }
+        }
+      }
+    }
+  },
   "prune": {
     "name": "prune",
     "description": "Deletes the last N messages (up to 500; including ones >14d old) — filter by user/regex",

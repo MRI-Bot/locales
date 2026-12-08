@@ -100,6 +100,10 @@
     "donationHint": "El checkout se convierte en donación: quien paga debe marcar que entiende que es una donación voluntaria y no reembolsable, y el texto aceptado queda guardado en cada suscriptor.",
     "donationNotice": "Aviso en el checkout (opcional)",
     "donationNoticeHint": "Di qué recibe la persona como agradecimiento y que no hay reembolso. Vacío usa el texto de ejemplo.",
+    "memberDiscount": "Descuento por rol",
+    "memberDiscountNone": "Sin descuento por rol",
+    "memberDiscountPercent": "Porcentaje de descuento",
+    "memberDiscountHint": "Quien tiene el rol paga menos en la suscripción y en los paquetes, sobre el precio del plan. Cuenta quien recibe: en un regalo, el rol de quien lo recibe. Quien ya está suscrito con tarjeta sigue con el monto que autorizó.",
     "create": "Crear plan"
   },
   "section": {

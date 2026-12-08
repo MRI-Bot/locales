@@ -1,0 +1,91 @@
+{
+  "duration": {
+    "lessThanMinute": "menos de 1 min",
+    "minutes": "{m} min",
+    "hoursMinutes": "{h} h {m} min"
+  },
+  "panel": {
+    "title": "Fichaje · {clock}",
+    "description": "Usa los botones de abajo para entrar y salir de servicio. Cada turno queda registrado con inicio, fin y tiempo total.",
+    "descriptionGame": "El turno de este reloj se abre y se cierra desde el juego. Usa el botón de abajo para ver tus horas.",
+    "onDuty": "En servicio ahora · {count}",
+    "nobody": "Nadie está en servicio en este momento.",
+    "line": "{member} desde {since} · {elapsed}",
+    "lineTicket": "{member} desde {since} · {elapsed} · abierto por ticket",
+    "more": "{count, plural, one {y # miembro más} other {y # miembros más}}",
+    "footer": "Un turno abierto se cierra solo después de {hours} h · Actualizado",
+    "buttonIn": "Entrar en servicio",
+    "buttonOut": "Salir de servicio",
+    "buttonHours": "Mis horas"
+  },
+  "log": {
+    "title": "Registro de Fichaje",
+    "member": "Miembro",
+    "clock": "Reloj",
+    "status": "Estado",
+    "start": "Inicio",
+    "end": "Fin",
+    "total": "Tiempo total",
+    "note": "Observación",
+    "pending": "—",
+    "statusOpen": "En servicio",
+    "statusClosed": "Finalizado",
+    "statusIdle": "Cerrado por inactividad",
+    "statusTimeout": "Cerrado por el límite de {hours} h",
+    "statusSwitch": "Cambió de reloj",
+    "statusRoleLost": "Cerrado: perdió el rol del reloj",
+    "statusAdmin": "Finalizado por un admin",
+    "statusVoided": "Anulado",
+    "originButton": "Origen: botón del panel",
+    "originCommand": "Origen: comando",
+    "originTicket": "Origen: ticket",
+    "originGame": "Origen: turno en el juego",
+    "originAdmin": "Origen: admin",
+    "originOther": "Origen: otro",
+    "autoIdle": "Cerrado automáticamente: sin actividad en tickets",
+    "autoTimeout": "Cerrado automáticamente: superó el límite del turno",
+    "edited": "Horario ajustado por un admin"
+  },
+  "reply": {
+    "guildOnly": "El fichaje solo funciona dentro de un servidor.",
+    "invalid": "Este botón ya no es válido. Usa el panel de fichaje de nuevo.",
+    "opened": "Entrada registrada a las {time}. Buen turno.",
+    "switched": "Reloj cambiado: entraste en {clock} a las {time}. Buen turno.",
+    "alreadyOpen": "Ya estás en servicio desde las {time}.",
+    "otherOpen": "Estás en servicio en {other} desde las {time}. Para entrar en {clock}, cambia de reloj: el turno actual se cierra y el nuevo se abre en el mismo instante.",
+    "switchButton": "Cambiar de reloj",
+    "closed": "Salida registrada. Estuviste {duration} en servicio, de {start} a {end}.",
+    "notOpen": "No estás en servicio en {clock}.",
+    "notOpenAny": "No estás en servicio.",
+    "error": "No se pudo registrar el fichaje ahora. Inténtalo de nuevo en unos instantes."
+  },
+  "hours": {
+    "title": "Tus horas · {clock}",
+    "titleAll": "Tus horas",
+    "today": "Hoy",
+    "week": "Esta semana",
+    "month": "Últimos 30 días",
+    "withShifts": "{duration} · {shifts, plural, one {# turno} other {# turnos}}",
+    "clockLine": "Hoy: {today} · Esta semana: {week} · Últimos 30 días: {month}",
+    "onDutySince": "En servicio desde las {time}.",
+    "autoClosed": "{count, plural, one {# turno de esta semana se cerró automáticamente.} other {# turnos de esta semana se cerraron automáticamente.}}",
+    "empty": "Todavía no tienes horas registradas en este servidor."
+  },
+  "command": {
+    "noClocks": "No hay ningún reloj de fichaje disponible para ti en este servidor.",
+    "clockNotFound": "Reloj no encontrado, o no tienes ninguno de sus roles.",
+    "chooseClock": "Puedes fichar en más de un reloj. Elige uno en la opción del comando: {clocks}.",
+    "chooseOpen": "Estás en servicio en más de un reloj. Elige cuál cerrar en la opción del comando: {clocks}.",
+    "statusHeader": "Estás en servicio:",
+    "statusLine": "{clock}: desde {since} · {elapsed}"
+  },
+  "report": {
+    "title": "Informe de fichaje",
+    "period": "Horas del {from} al {to}.",
+    "empty": "Nadie fichó en este período.",
+    "clockTotal": "{total} · {members, plural, one {# miembro} other {# miembros}}",
+    "line": "{position}. {member} · {duration} · {shifts, plural, one {# turno} other {# turnos}}",
+    "more": "{count, plural, one {y # miembro más} other {y # miembros más}}",
+    "footer": "Informe semanal · los turnos anulados no cuentan"
+  }
+}

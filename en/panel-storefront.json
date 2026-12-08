@@ -363,6 +363,10 @@
     "couponPlaceholder": "COUPON",
     "apply": "Apply",
     "couponAppliedCode": "Coupon {code} applied: -{amount}",
+    "memberDiscountRole": "{role} discount ({percent}%): -{amount}",
+    "memberDiscount": "Your role discount ({percent}%): -{amount}",
+    "memberPriceRole": "Special amount for members with the {role} role",
+    "memberPrice": "Special amount for your role",
     "donatePix": "Donate with Pix",
     "card": "Card",
     "donateMp": "Donate on Mercado Pago",
@@ -372,7 +376,16 @@
       "paymentOnce": "One-time payment: no recurring charge and no saved card.",
       "donationRecurring": "Recurring donation on Mercado Pago, cancel anytime.",
       "recurring": "You authorize the recurring charge on Mercado Pago and can cancel anytime."
-    }
+    },
+    "method": {
+      "title": "How to pay",
+      "pix": "Pix",
+      "pixHint": "Instant, from your bank app",
+      "mp": "Mercado Pago",
+      "mpHint": "Renews every month, card or balance"
+    },
+    "payMp": "Pay with Mercado Pago",
+    "donationRequired": "Tick the box above to continue"
   },
   "pix": {
     "notConfirmed": "The payment was not confirmed. Try again.",

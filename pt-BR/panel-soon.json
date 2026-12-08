@@ -21,18 +21,6 @@
     "open": "Aberto",
     "closed": "Fechado"
   },
-  "clockIn": {
-    "title": "Bater Ponto",
-    "activeStaff": "Staff Ativa (Relógio)",
-    "moderator": "Moderador_{n}",
-    "history": "Histórico RP",
-    "officer": "Policial_{n}",
-    "yesterdayAt": "Ontem às {time}",
-    "weeklyReports": "Relatórios Semanais",
-    "hoursGoal": "Meta de Horas (Staff)",
-    "highlight": "Destaque da Semana",
-    "hoursWorked": "{count, plural, one {# hora trabalhada} other {# horas trabalhadas}}"
-  },
   "vips": {
     "title": "VIPs & Doações",
     "description": "Sincronização de cargos Discord e benefícios In-Game.",
