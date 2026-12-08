@@ -807,6 +807,46 @@
     "name": "poll",
     "description": "Abre o menu de enquetes (admin)."
   },
+  "ponto": {
+    "name": "ponto",
+    "description": "Bate ponto: entra e sai de serviço e mostra suas horas.",
+    "options": {
+      "entrar": {
+        "name": "entrar",
+        "description": "Entra em serviço.",
+        "options": {
+          "relogio": {
+            "name": "relogio",
+            "description": "Relógio em que você vai entrar"
+          }
+        }
+      },
+      "sair": {
+        "name": "sair",
+        "description": "Sai de serviço.",
+        "options": {
+          "relogio": {
+            "name": "relogio",
+            "description": "Relógio do turno que você vai fechar"
+          }
+        }
+      },
+      "status": {
+        "name": "status",
+        "description": "Mostra se você está em serviço e desde quando."
+      },
+      "horas": {
+        "name": "horas",
+        "description": "Mostra suas horas de hoje, da semana e dos últimos 30 dias.",
+        "options": {
+          "relogio": {
+            "name": "relogio",
+            "description": "Relógio das horas que você quer ver"
+          }
+        }
+      }
+    }
+  },
   "prune": {
     "name": "prune",
     "description": "Apaga as últimas N mensagens (até 500; inclusive antigas >14d) — filtra por user/regex",

@@ -1,0 +1,91 @@
+{
+  "duration": {
+    "lessThanMinute": "menos de 1 min",
+    "minutes": "{m} min",
+    "hoursMinutes": "{h} h {m} min"
+  },
+  "panel": {
+    "title": "Ponto · {clock}",
+    "description": "Use os botões abaixo para entrar e sair de serviço. Cada turno fica registrado com início, fim e tempo total.",
+    "descriptionGame": "O turno deste relógio abre e fecha pelo jogo. Use o botão abaixo para ver suas horas.",
+    "onDuty": "Em serviço agora · {count}",
+    "nobody": "Ninguém em serviço no momento.",
+    "line": "{member} desde {since} · {elapsed}",
+    "lineTicket": "{member} desde {since} · {elapsed} · aberto por ticket",
+    "more": "{count, plural, one {e mais # membro} other {e mais # membros}}",
+    "footer": "Turno aberto fecha sozinho depois de {hours} h · Atualizado",
+    "buttonIn": "Entrar em serviço",
+    "buttonOut": "Sair de serviço",
+    "buttonHours": "Minhas horas"
+  },
+  "log": {
+    "title": "Registro de Ponto",
+    "member": "Membro",
+    "clock": "Relógio",
+    "status": "Status",
+    "start": "Início",
+    "end": "Fim",
+    "total": "Tempo total",
+    "note": "Observação",
+    "pending": "—",
+    "statusOpen": "Em serviço",
+    "statusClosed": "Finalizado",
+    "statusIdle": "Fechado por inatividade",
+    "statusTimeout": "Fechado pelo teto de {hours} h",
+    "statusSwitch": "Trocou de ponto",
+    "statusRoleLost": "Fechado: perdeu o cargo do relógio",
+    "statusAdmin": "Encerrado por um admin",
+    "statusVoided": "Anulado",
+    "originButton": "Origem: botão do painel",
+    "originCommand": "Origem: comando",
+    "originTicket": "Origem: ticket",
+    "originGame": "Origem: turno no jogo",
+    "originAdmin": "Origem: admin",
+    "originOther": "Origem: outra",
+    "autoIdle": "Fechado automaticamente: sem atividade em ticket",
+    "autoTimeout": "Fechado automaticamente: passou do teto do turno",
+    "edited": "Horário ajustado por um admin"
+  },
+  "reply": {
+    "guildOnly": "O ponto só funciona dentro de um servidor.",
+    "invalid": "Este botão não é mais válido. Use o painel do ponto de novo.",
+    "opened": "Ponto aberto às {time}. Bom turno.",
+    "switched": "Ponto trocado: você entrou em {clock} às {time}. Bom turno.",
+    "alreadyOpen": "Você já está em serviço desde {time}.",
+    "otherOpen": "Você está em serviço em {other} desde {time}. Para entrar em {clock}, troque de ponto: o turno atual fecha e o novo abre no mesmo instante.",
+    "switchButton": "Trocar de ponto",
+    "closed": "Ponto fechado. Você ficou {duration} em serviço, de {start} a {end}.",
+    "notOpen": "Você não está em serviço em {clock}.",
+    "notOpenAny": "Você não está em serviço.",
+    "error": "Não foi possível registrar o ponto agora. Tente de novo em instantes."
+  },
+  "hours": {
+    "title": "Suas horas · {clock}",
+    "titleAll": "Suas horas",
+    "today": "Hoje",
+    "week": "Esta semana",
+    "month": "Últimos 30 dias",
+    "withShifts": "{duration} · {shifts, plural, one {# turno} other {# turnos}}",
+    "clockLine": "Hoje: {today} · Esta semana: {week} · Últimos 30 dias: {month}",
+    "onDutySince": "Em serviço desde {time}.",
+    "autoClosed": "{count, plural, one {# turno desta semana foi fechado automaticamente.} other {# turnos desta semana foram fechados automaticamente.}}",
+    "empty": "Você ainda não tem horas registradas neste servidor."
+  },
+  "command": {
+    "noClocks": "Nenhum relógio de ponto está disponível para você neste servidor.",
+    "clockNotFound": "Relógio não encontrado, ou você não tem um cargo dele.",
+    "chooseClock": "Você pode bater ponto em mais de um relógio. Escolha um na opção do comando: {clocks}.",
+    "chooseOpen": "Você está em serviço em mais de um relógio. Escolha qual fechar na opção do comando: {clocks}.",
+    "statusHeader": "Você está em serviço:",
+    "statusLine": "{clock}: desde {since} · {elapsed}"
+  },
+  "report": {
+    "title": "Relatório do ponto",
+    "period": "Horas de {from} a {to}.",
+    "empty": "Ninguém bateu ponto neste período.",
+    "clockTotal": "{total} · {members, plural, one {# membro} other {# membros}}",
+    "line": "{position}. {member} · {duration} · {shifts, plural, one {# turno} other {# turnos}}",
+    "more": "{count, plural, one {e mais # membro} other {e mais # membros}}",
+    "footer": "Relatório semanal · turnos anulados não contam"
+  }
+}

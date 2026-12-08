@@ -21,18 +21,6 @@
     "open": "Open",
     "closed": "Closed"
   },
-  "clockIn": {
-    "title": "Clock In",
-    "activeStaff": "Active Staff (Clock)",
-    "moderator": "Moderator_{n}",
-    "history": "RP History",
-    "officer": "Officer_{n}",
-    "yesterdayAt": "Yesterday at {time}",
-    "weeklyReports": "Weekly Reports",
-    "hoursGoal": "Hours Goal (Staff)",
-    "highlight": "Highlight of the Week",
-    "hoursWorked": "{count, plural, one {# hour worked} other {# hours worked}}"
-  },
   "vips": {
     "title": "VIPs & Donations",
     "description": "Sync Discord roles and in-game perks.",

@@ -363,6 +363,10 @@
     "couponPlaceholder": "CUPÓN",
     "apply": "Aplicar",
     "couponAppliedCode": "Cupón {code} aplicado: -{amount}",
+    "memberDiscountRole": "Descuento {role} ({percent}%): -{amount}",
+    "memberDiscount": "Descuento de tu rol ({percent}%): -{amount}",
+    "memberPriceRole": "Monto especial para quien tiene el rol {role}",
+    "memberPrice": "Monto especial de tu rol",
     "donatePix": "Donar con Pix",
     "card": "Tarjeta",
     "donateMp": "Donar en Mercado Pago",
@@ -372,7 +376,16 @@
       "paymentOnce": "Pago único: sin cobro recurrente ni tarjeta guardada.",
       "donationRecurring": "Donación recurrente en Mercado Pago, cancela cuando quieras.",
       "recurring": "Autorizas el cobro recurrente en Mercado Pago y cancelas cuando quieras."
-    }
+    },
+    "method": {
+      "title": "Cómo pagar",
+      "pix": "Pix",
+      "pixHint": "Al instante, desde la app del banco",
+      "mp": "Mercado Pago",
+      "mpHint": "Se renueva cada mes, tarjeta o saldo"
+    },
+    "payMp": "Pagar con Mercado Pago",
+    "donationRequired": "Marca la casilla de arriba para continuar"
   },
   "pix": {
     "notConfirmed": "El pago no se confirmó. Inténtalo de nuevo.",

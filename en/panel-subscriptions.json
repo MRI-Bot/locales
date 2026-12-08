@@ -100,6 +100,10 @@
     "donationHint": "Checkout becomes a donation: the payer must confirm they understand it's a voluntary, non-refundable donation, and the accepted text is stored for each subscriber.",
     "donationNotice": "Checkout notice (optional)",
     "donationNoticeHint": "Say what the person gets as a thank-you and that there are no refunds. Empty uses the example text.",
+    "memberDiscount": "Role discount",
+    "memberDiscountNone": "No role discount",
+    "memberDiscountPercent": "Discount percent",
+    "memberDiscountHint": "Members with the role pay less for the subscription and the packages, on top of the plan price. It goes by who receives: in a gift, the role of the person who gets it. Card subscribers keep the amount they authorized.",
     "create": "Create plan"
   },
   "section": {
