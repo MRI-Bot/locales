@@ -355,6 +355,7 @@
     },
     "intro1": "With the CDN on, players download the server resources from Cloudflare's edge instead of your server's link. The first player for each file fetches it from the server; the following ones get it from the cache.",
     "intro2": "If the CDN goes down, the MRI resource notices within 30 s and hands the download back to the server by itself. MRI being down does not affect servers that already have the CDN applied.",
+    "expiry": "A cached file that goes {days, plural, one {# day} other {# days}} without being downloaded is deleted automatically. An old version of a file is removed about a day after the new one is cached. If a player requests it again, it is fetched from your server.",
     "unavailable": "The resource CDN is not available on the platform yet.",
     "proLock": "The resource CDN is part of the Pro plan.",
     "noServers": "No game servers registered. Add one in Settings.",

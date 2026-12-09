@@ -120,6 +120,7 @@
     "boostEnded": "Boost finalizado",
     "subscriptionEnded": "Suscripción cancelada/vencida",
     "saleRefunded": "Venta reembolsada",
-    "botIdentity": "Identidad del bot por servidor desde el panel"
+    "botIdentity": "Identidad del bot por servidor desde el panel",
+    "clockinDuty": "Fichar — rol en servicio"
   }
 }
