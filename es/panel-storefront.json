@@ -599,7 +599,9 @@
       "embedUrl": "Enlace o código para insertar",
       "embedHeight": "Altura (px)",
       "tabItems": "Pestañas",
-      "overlay": "Oscurecer la foto (%)"
+      "overlay": "Oscurecer la foto (%)",
+      "imageFocus": "Foco de la imagen",
+      "heroHeight": "Altura de la portada"
     },
     "placeholders": {
       "eyebrow": "Bienvenido al servidor",
@@ -646,7 +648,8 @@
       "discordFromSocial": "Usa el enlace de Discord de las redes sociales de la tienda.",
       "namesOnly": "Muestra solo el nombre de Discord, nunca el valor gastado.",
       "formChannel": "El mensaje no se guarda: solo va a este canal.",
-      "embedUrl": "Pega el enlace https o el código <iframe> que te da el sitio (Google Maps, YouTube, un formulario)."
+      "embedUrl": "Pega el enlace https o el código <iframe> que te da el sitio (Google Maps, YouTube, un formulario).",
+      "imageFocus": "La pantalla recorta la imagen para que quepa: elige la parte que nunca puede desaparecer. Una imagen ancha, de unos 2400×1050, funciona mejor."
     },
     "nouns": {
       "number": "número",
@@ -665,6 +668,18 @@
       "narrow": "Estrecho",
       "normal": "Normal",
       "wide": "Ancho"
+    },
+    "imageFocus": {
+      "center": "Centro",
+      "top": "Arriba",
+      "bottom": "Abajo",
+      "left": "Izquierda",
+      "right": "Derecha"
+    },
+    "heroHeight": {
+      "medium": "Media",
+      "short": "Baja",
+      "full": "Pantalla completa"
     }
   },
   "presets": {
