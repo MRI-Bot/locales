@@ -120,6 +120,7 @@
     "boostEnded": "Boost ended",
     "subscriptionEnded": "Subscription cancelled/expired",
     "saleRefunded": "Sale refunded",
-    "botIdentity": "Per-server bot identity from the dashboard"
+    "botIdentity": "Per-server bot identity from the dashboard",
+    "clockinDuty": "Clock-in — on-duty role"
   }
 }

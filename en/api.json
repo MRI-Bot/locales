@@ -337,6 +337,7 @@
   "clockinPkg": {
     "clockDisabled": "This clock is disabled.",
     "clockNotFound": "Clock not found.",
+    "dutyRoleConflict": "The on-duty role cannot be one of the roles that clock in.",
     "futureInterval": "The shift cannot end in the future.",
     "gameNotInPlan": "Clocking in from the game is not included in this server's plan.",
     "guildNotFound": "Server not found.",
@@ -345,6 +346,7 @@
     "intervalTooOld": "Shifts can only be added or edited for the last {days} days.",
     "invalidAdjustment": "Invalid adjustment type.",
     "invalidChannel": "Invalid channel.",
+    "invalidDutyRole": "Invalid on-duty role.",
     "invalidGameJob": "Invalid in-game job name.",
     "invalidIdleClose": "The idle time must be between {min} and {max} minutes.",
     "invalidInterval": "The shift must end after it starts.",
@@ -721,6 +723,7 @@
   },
   "fivemCdn": {
     "invalidFiles": "Select 1 to 100 of this server's files.",
+    "invalidIdleDays": "Enter a period from {min} to {max} days.",
     "apiKeyNotFound": "API key not found on this server.",
     "invalidPort": "Invalid port.",
     "notConfigured": "CDN not set up on this server.",

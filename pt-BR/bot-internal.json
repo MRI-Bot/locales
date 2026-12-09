@@ -120,6 +120,7 @@
     "boostEnded": "Boost encerrado",
     "subscriptionEnded": "Subscription cancelada/expirada",
     "saleRefunded": "Venda estornada",
-    "botIdentity": "Bot identity per-server via painel"
+    "botIdentity": "Bot identity per-server via painel",
+    "clockinDuty": "Bater Ponto — cargo em serviço"
   }
 }

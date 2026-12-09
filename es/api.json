@@ -337,6 +337,7 @@
   "clockinPkg": {
     "clockDisabled": "Este reloj está desactivado.",
     "clockNotFound": "Reloj no encontrado.",
+    "dutyRoleConflict": "El rol en servicio no puede ser uno de los roles que fichan.",
     "futureInterval": "El turno no puede terminar en el futuro.",
     "gameNotInPlan": "El fichaje desde el juego no está incluido en el plan de este servidor.",
     "guildNotFound": "Servidor no encontrado.",
@@ -345,6 +346,7 @@
     "intervalTooOld": "Solo se pueden registrar o editar turnos de los últimos {days} días.",
     "invalidAdjustment": "Tipo de ajuste no válido.",
     "invalidChannel": "Canal no válido.",
+    "invalidDutyRole": "Rol en servicio no válido.",
     "invalidGameJob": "Nombre del empleo en el juego no válido.",
     "invalidIdleClose": "El tiempo sin actividad debe estar entre {min} y {max} minutos.",
     "invalidInterval": "El fin del turno debe ser posterior al inicio.",
@@ -721,6 +723,7 @@
   },
   "fivemCdn": {
     "invalidFiles": "Selecciona de 1 a 100 archivos de este servidor.",
+    "invalidIdleDays": "Indica un plazo de {min} a {max} días.",
     "apiKeyNotFound": "API key no encontrada en este servidor.",
     "invalidPort": "Puerto inválido.",
     "notConfigured": "CDN no configurado en este servidor.",

@@ -355,6 +355,7 @@
     },
     "intro1": "Con el CDN activado, los jugadores descargan los resources del servidor desde el borde de Cloudflare en lugar del enlace de tu servidor. El primer jugador de cada archivo lo busca en el servidor; los siguientes lo reciben de la caché.",
     "intro2": "Si el CDN cae, el resource de MRI lo detecta en hasta 30 s y devuelve la descarga al servidor solo. MRI caído no afecta a quien ya tiene el CDN aplicado.",
+    "expiry": "Un archivo en caché que pasa {days, plural, one {# día} other {# días}} sin descargarse se borra automáticamente. La versión antigua de un archivo se elimina cerca de un día después de que la nueva entra en la caché. Si un jugador lo pide de nuevo, vuelve desde tu servidor.",
     "unavailable": "El CDN de resources aún no está disponible en la plataforma.",
     "proLock": "El CDN de resources forma parte del plan Pro.",
     "noServers": "No hay servidores de juego registrados. Agrega uno en Configuración.",
