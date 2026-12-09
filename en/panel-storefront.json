@@ -599,7 +599,9 @@
       "embedUrl": "Link or code to embed",
       "embedHeight": "Height (px)",
       "tabItems": "Tabs",
-      "overlay": "Darken the photo (%)"
+      "overlay": "Darken the photo (%)",
+      "imageFocus": "Image focus",
+      "heroHeight": "Cover height"
     },
     "placeholders": {
       "eyebrow": "Welcome to the server",
@@ -646,7 +648,8 @@
       "discordFromSocial": "Uses the Discord link from the store social links.",
       "namesOnly": "Shows only the Discord name, never the amount spent.",
       "formChannel": "The message is not stored: it only goes to this channel.",
-      "embedUrl": "Paste the https link or the <iframe> code the site gives you (Google Maps, YouTube, a form)."
+      "embedUrl": "Paste the https link or the <iframe> code the site gives you (Google Maps, YouTube, a form).",
+      "imageFocus": "The screen crops the image to fit: pick the part that must always show. A wide image, around 2400×1050, works best."
     },
     "nouns": {
       "number": "number",
@@ -665,6 +668,18 @@
       "narrow": "Narrow",
       "normal": "Normal",
       "wide": "Wide"
+    },
+    "imageFocus": {
+      "center": "Center",
+      "top": "Top",
+      "bottom": "Bottom",
+      "left": "Left",
+      "right": "Right"
+    },
+    "heroHeight": {
+      "medium": "Medium",
+      "short": "Short",
+      "full": "Full screen"
     }
   },
   "presets": {
