@@ -148,6 +148,7 @@
       "mpReconcile": "Conciliación MP",
       "mpPreapproval": "Webhook MP (suscripción)",
       "mpRecurringCharge": "Cobro recurrente",
+      "mpBillingDateChanged": "Día de cobro cambiado",
       "notifyActivated": "Notificación: activada",
       "notifyRenewed": "Notificación: renovada",
       "notifyPaymentFailed": "Notificación: pago fallido",
@@ -316,6 +317,16 @@
       "failed": "No se pudo volver a verificar.",
       "hint": "Consulta Mercado Pago y activa la suscripción si el pago ya se realizó.",
       "action": "Volver a verificar"
+    },
+    "billingDay": {
+      "action": "Cambiar día de cobro",
+      "title": "Cambiar día de cobro",
+      "description": "Hoy el próximo cobro está programado para el {date}. Al cambiarlo, Mercado Pago pasará a cobrar cada mes el nuevo día, desde la primera fecha con ese día después del período ya pagado: ningún cobro se adelanta.",
+      "dayLabel": "Nuevo día de cobro",
+      "hint": "Solo aplica a suscripciones recurrentes mensuales. El miembro no necesita autorizar de nuevo.",
+      "confirm": "Cambiar",
+      "done": "Día de cobro actualizado. Próximo cobro el {date}.",
+      "failed": "No se pudo cambiar el día de cobro."
     },
     "refund": {
       "title": "¿Reembolsar {amount}?",
