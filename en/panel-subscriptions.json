@@ -148,6 +148,7 @@
       "mpReconcile": "MP reconciliation",
       "mpPreapproval": "MP webhook (subscription)",
       "mpRecurringCharge": "Recurring charge",
+      "mpBillingDateChanged": "Billing day changed",
       "notifyActivated": "Notification: activated",
       "notifyRenewed": "Notification: renewed",
       "notifyPaymentFailed": "Notification: payment failed",
@@ -316,6 +317,16 @@
       "failed": "Failed to recheck.",
       "hint": "Checks Mercado Pago and activates the subscription if the payment has already been made.",
       "action": "Recheck"
+    },
+    "billingDay": {
+      "action": "Change billing day",
+      "title": "Change billing day",
+      "description": "The next charge is currently scheduled for {date}. After the change, Mercado Pago will charge monthly on the new day, starting from the first date with that day after the already-paid period — no charge is moved earlier.",
+      "dayLabel": "New billing day",
+      "hint": "Only applies to monthly recurring subscriptions. The member doesn't need to authorize again.",
+      "confirm": "Change",
+      "done": "Billing day updated. Next charge on {date}.",
+      "failed": "Failed to change the billing day."
     },
     "refund": {
       "title": "Refund {amount}?",
