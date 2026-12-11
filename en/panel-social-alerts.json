@@ -52,7 +52,7 @@
     "subtitle": "The Bot posts in this server when the creator publishes the chosen content.",
     "provider": {
       "label": "1. Platform",
-      "hint": "YouTube and Twitch have official detection (push). Kick/TikTok/Instagram are Pro.",
+      "hint": "YouTube and Twitch have official detection (push). Kick/TikTok are Pro.",
       "immutable": "The platform can't change after creation."
     },
     "handle": {

@@ -20,7 +20,7 @@
     "mta": "Connect your MTA:SA server.",
     "whitelist": "Whitelist form with approval.",
     "logs": "In-game event logs on Discord.",
-    "social_alerts": "Live/video/post alerts: YouTube, Twitch, Kick, TikTok, Instagram.",
+    "social_alerts": "Live/video/post alerts: YouTube, Twitch, Kick, TikTok.",
     "ai_helper": "AI that answers members' questions automatically in the channels.",
     "direct_messages": "Send bulk DMs from the bot to the members of a role, with a delivery report.",
     "community": "Suggestions with voting, bug reports, invite ranking and anonymous messages.",
