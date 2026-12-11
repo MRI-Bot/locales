@@ -81,8 +81,15 @@
       "placeholders": "Placeholders:",
       "hint": "Vacío = el Bot usa un mensaje predeterminado. El editor de Embed (MessageDesign V2) llega en Pro."
     },
+    "kinds": {
+      "label": "5. Mensaje por tipo (opcional)",
+      "hint": "Plantilla/diseño propio por tipo. Los tipos sin uno usan el mensaje general de arriba.",
+      "templatePlaceholder": "ej.: Short nuevo: {title}",
+      "designToggle": "Diseño propio (V2) para este tipo",
+      "designLocked": "Los diseños V2 por tipo requieren la función Pro de diseño de mensajes."
+    },
     "offline": {
-      "label": "5. Mensaje al terminar el directo",
+      "label": "6. Mensaje al terminar el directo",
       "hint": "Lo que el bot edita en el mensaje cuando termina la transmisión. Vacío = texto predeterminado. Sin la función Pro, la alerta queda como en directo.",
       "templateLabel": "Plantilla de cierre",
       "templatePlaceholder": "ej.: {author} terminó el directo después de {duration}. ¡Gracias por ver!",

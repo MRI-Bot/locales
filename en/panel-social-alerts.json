@@ -81,8 +81,15 @@
       "placeholders": "Placeholders:",
       "hint": "Empty = the Bot uses a default message. The Embed editor (MessageDesign V2) is coming to Pro."
     },
+    "kinds": {
+      "label": "5. Message per type (optional)",
+      "hint": "Custom template/design per type. Types without one fall back to the general message above.",
+      "templatePlaceholder": "e.g. New short: {title}",
+      "designToggle": "Custom design (V2) for this type",
+      "designLocked": "Per-type V2 designs require the Pro message design feature."
+    },
     "offline": {
-      "label": "5. Message when the stream ends",
+      "label": "6. Message when the stream ends",
       "hint": "What the bot edits the message to when the stream ends. Empty = default text. Without the Pro feature, the alert stays as live.",
       "templateLabel": "End-of-stream template",
       "templatePlaceholder": "e.g. {author} ended the stream after {duration}. Thanks for watching!",
