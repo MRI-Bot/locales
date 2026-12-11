@@ -1440,7 +1440,9 @@
     "channelRequired": "Indica el canal de destino.",
     "duplicateSubscription": "Ya existe un seguimiento de este creador en este proveedor.",
     "handleRequired": "Indica el handle del creador.",
-    "pollProvidersRequirePro": "Los proveedores Kick/TikTok/Instagram requieren el plan Pro.",
+    "identityResolutionFailed": "No se pudo encontrar ese canal en {provider}. Revisa el handle ingresado e inténtalo de nuevo.",
+    "pollProvidersRequirePro": "Los proveedores Kick/TikTok requieren el plan Pro.",
+    "providerUnavailable": "Ese proveedor no está disponible en este momento.",
     "subscriptionNotFound": "Seguimiento no encontrado."
   },
   "statusPanel": {
