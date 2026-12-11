@@ -106,7 +106,9 @@
     "selectAll": "Select all",
     "clear": "Clear",
     "groupOff": "Unselect group",
-    "groupOn": "Select group"
+    "groupOn": "Select group",
+    "fullAccess": "Full access",
+    "fullAccessHint": "Everything a key can do, including modules you turn on later: sales, subscribers, publishing the store and delivery. Only FiveM and MTA, which are the game server key, stay out."
   },
   "status": {
     "revoked": "Revoked",

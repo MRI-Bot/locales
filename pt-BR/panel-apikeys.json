@@ -106,7 +106,9 @@
     "selectAll": "Selecionar tudo",
     "clear": "Limpar",
     "groupOff": "Desmarcar grupo",
-    "groupOn": "Marcar grupo"
+    "groupOn": "Marcar grupo",
+    "fullAccess": "Acesso total",
+    "fullAccessHint": "Tudo o que a chave pode fazer, inclusive nos módulos que você ligar depois: vendas, assinantes, publicar a loja e entrega. Só o FiveM e o MTA, que são a chave do servidor de jogo, ficam de fora."
   },
   "status": {
     "revoked": "Revogada",
