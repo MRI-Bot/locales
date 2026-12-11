@@ -148,7 +148,6 @@
       "mpReconcile": "Reconciliação MP",
       "mpPreapproval": "Webhook MP (assinatura)",
       "mpRecurringCharge": "Cobrança recorrente",
-      "mpBillingDateChanged": "Dia de cobrança alterado",
       "notifyActivated": "Notificação: ativada",
       "notifyRenewed": "Notificação: renovada",
       "notifyPaymentFailed": "Notificação: pagamento falhou",
@@ -317,16 +316,6 @@
       "failed": "Falha ao reverificar.",
       "hint": "Consulta o Mercado Pago e ativa a assinatura se o pagamento já foi feito.",
       "action": "Reverificar"
-    },
-    "billingDay": {
-      "action": "Mudar dia de cobrança",
-      "title": "Mudar dia de cobrança",
-      "description": "Hoje a próxima cobrança está marcada para {date}. Ao mudar, o Mercado Pago passa a cobrar todo mês no novo dia, a partir da primeira data com esse dia depois do período já pago — nenhuma cobrança é adiantada.",
-      "dayLabel": "Novo dia de cobrança",
-      "hint": "Vale só pra assinatura recorrente cobrada por mês. O membro não precisa autorizar de novo.",
-      "confirm": "Mudar",
-      "done": "Dia de cobrança atualizado. Próxima cobrança em {date}.",
-      "failed": "Falha ao mudar o dia de cobrança."
     },
     "refund": {
       "title": "Reembolsar {amount}?",
