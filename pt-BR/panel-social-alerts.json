@@ -81,6 +81,14 @@
       "placeholders": "Placeholders:",
       "hint": "Vazio = o bot usa uma mensagem padrão. Editor de embed (MessageDesign V2) chega no Pro."
     },
+    "offline": {
+      "label": "5. Mensagem ao encerrar a live",
+      "hint": "O que o bot edita na mensagem quando a transmissão encerra. Vazio = texto padrão. Sem o recurso Pro, o alerta fica como está ao vivo.",
+      "templateLabel": "Template de encerramento",
+      "templatePlaceholder": "ex: {author} encerrou a live depois de {duration}. Valeu a quem assistiu!",
+      "designToggle": "Usar design próprio (V2) no encerramento",
+      "designLocked": "O design V2 exige o recurso Pro de design de mensagens."
+    },
     "enabled": "Ativo",
     "create": "Criar"
   }
