@@ -141,6 +141,14 @@
       "label": "FiveM: cambiar configuración",
       "description": "Permite cambiar vínculo, entrada, apodo, acciones por rol, permisos ACE y paneles de estado. Puede dar poder de admin en el juego. No se lo des a la clave que va en el server.cfg."
     },
+    "minecraft_config_read": {
+      "label": "Minecraft: ver servidores y configuración",
+      "description": "Permite leer los servidores conectados, las acciones de entrega, los ajustes, los jugadores y el historial de entregas."
+    },
+    "minecraft_config_write": {
+      "label": "Minecraft: cambiar servidores y configuración",
+      "description": "Permite agregar y desconectar servidores, generar códigos de activación, cambiar acciones (comandos de consola en el juego), ajustes, desvincular jugadores y reenviar entregas."
+    },
     "mta": {
       "label": "MTA",
       "description": "Permite vincular y verificar roles en el servidor MTA"
