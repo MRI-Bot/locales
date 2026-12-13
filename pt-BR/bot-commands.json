@@ -1069,11 +1069,11 @@
   },
   "vincular": {
     "name": "vincular",
-    "description": "Vincula sua conta Discord ao FiveM usando o código mostrado no servidor.",
+    "description": "Vincula sua conta Discord ao jogo usando o código mostrado no servidor.",
     "options": {
       "code": {
         "name": "code",
-        "description": "Código de 4 caracteres mostrado quando você entrou no FiveM"
+        "description": "Código de 4 caracteres mostrado no jogo"
       }
     }
   },

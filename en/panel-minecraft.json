@@ -124,7 +124,7 @@
   },
   "settings": {
     "linkCommand": "Link command in game",
-    "linkCommandHint": "The player types this command in game, gets a code and uses /mc-link on Discord. The server picks up a new name on restart.",
+    "linkCommandHint": "The player types this command in game, gets a code and uses /link on Discord. The server picks up a new name on restart.",
     "altAccounts": "One Discord can have more than one player",
     "altAccountsHint": "Off, each Discord links one player only.",
     "messages": {
@@ -133,7 +133,7 @@
       "delivered": "Delivery message for actions without their own text"
     },
     "defaults": {
-      "link_code": "Your code is {code}. On Discord, use /mc-link {code}",
+      "link_code": "Your code is {code}. On Discord, use /link {code}",
       "link_already": "Your account is already linked to Discord.",
       "delivered": "Your purchase was delivered."
     },
