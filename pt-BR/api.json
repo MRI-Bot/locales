@@ -1199,6 +1199,7 @@
     "linkCodeNotFound": "Código não encontrado. Confira o que apareceu no jogo.",
     "linkCodeUsed": "Este código já foi usado.",
     "playerAlreadyLinked": "Este jogador já está vinculado a outra conta do Discord.",
+    "pluginUnavailable": "Plugin indisponível no momento. Tente de novo em instantes.",
     "serverDisabled": "Este servidor está desligado no painel.",
     "serverKeyUnreadable": "Não foi possível ler a chave deste servidor. Gere outro código no painel.",
     "serverNotFound": "Servidor Minecraft não encontrado.",
