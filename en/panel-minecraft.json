@@ -1,0 +1,143 @@
+{
+  "description": "Store delivery in game, Discord link and the players of your Minecraft server.",
+  "navLabel": "Minecraft screens",
+  "loading": "Loading...",
+  "tabs": {
+    "servers": "Servers",
+    "actions": "Actions",
+    "players": "Players",
+    "deliveries": "Deliveries",
+    "settings": "Settings"
+  },
+  "errors": {
+    "generic": "That did not work. Try again."
+  },
+  "servers": {
+    "summary": "{count} server(s), {online} online now, {players} playing.",
+    "name": "Server",
+    "status": "Status",
+    "version": "Version",
+    "players": "Players",
+    "lastSeen": "Last contact",
+    "online": "Online",
+    "offline": "Offline",
+    "waitingInstall": "Waiting for install",
+    "offlineMode": "offline mode",
+    "newCode": "New code",
+    "newCodeHint": "Creates a code to install again; the previous one stops working",
+    "disconnect": "Disconnect",
+    "disconnectTitle": "Disconnect {name}?",
+    "disconnectDescription": "The plugin loses access the next time it talks to MRI BOT. To come back, create a new code.",
+    "disconnected": "Server disconnected.",
+    "addFirst": "Connect your server",
+    "addAnother": "Add another server",
+    "addHint": "Each server of the network (lobby, skyblock, survival) is added on its own. Works on Spigot, Paper, Purpur and Folia, from 1.8.8 to the current version.",
+    "namePlaceholder": "E.g.: Skyblock",
+    "add": "Add"
+  },
+  "code": {
+    "title": "Install on {name}",
+    "step1": "Download the plugin ({link}) and put the file in the server's {folder} folder.",
+    "download": "MRI BOT for Minecraft",
+    "step2": "Restart the server.",
+    "step3": "In the server console, run:",
+    "copy": "Copy",
+    "copied": "Command copied.",
+    "once": "This code only shows now and lasts 30 days. If you lose it, create another.",
+    "close": "Close"
+  },
+  "actions": {
+    "intro": "Each action is a list of console commands the server runs when someone buys. Use the action in a Store product or a Subscription plan.",
+    "key": "Action name",
+    "keyHint": "Letters, numbers and _ . : -, no spaces. This is what shows in the Store.",
+    "label": "Description (optional)",
+    "commands": "Commands",
+    "commandsHint": "One per line, without the slash. You can use:",
+    "when": "When it runs",
+    "waitsOnline": "Waits for the player to join",
+    "runsNow": "Right away, even offline",
+    "needsOnline": "Wait for the player to be online",
+    "needsOnlineHint": "Turn on to give an inventory item. VIP, money and points run right away, even with the player offline.",
+    "vars": "Values that change per product",
+    "varKey": "name",
+    "varLabel": "label",
+    "varType": "Type",
+    "typeText": "Text",
+    "typeNumber": "Number",
+    "varDefault": "default",
+    "addVar": "Add value",
+    "varsHint": "Each value becomes a field in the product. E.g.: {days} so the same VIP sells 30 or 90 days.",
+    "notifyTitle": "Title on the player's screen (optional)",
+    "notifyMessage": "Message in the player's chat (optional)",
+    "servers": "Run only on these servers",
+    "serversHint": "None checked: runs on the first server that asks. Check when the command only exists on one of them (e.g.: the skyblock economy).",
+    "save": "Save action",
+    "cancel": "Cancel",
+    "saved": "Actions saved.",
+    "badKey": "The action name only takes letters, numbers and _ . : -.",
+    "noCommand": "Write at least one command.",
+    "remove": "Remove",
+    "removeTitle": "Remove the action {key}?",
+    "removeDescription": "Products that use this action stop delivering until you create another with the same name.",
+    "newTitle": "New action",
+    "custom": "From scratch",
+    "notDetected": "(plugin not found)"
+  },
+  "players": {
+    "search": "Search by nick",
+    "summary": "{total} player(s) joined so far, {linked} with Discord linked.",
+    "name": "Nick",
+    "lastSeen": "Last seen",
+    "notLinked": "not linked",
+    "unlink": "Unlink",
+    "unlinkTitle": "Unlink {name}?",
+    "unlinkDescription": "New purchases made with that Discord stop reaching this player until they link again.",
+    "empty": "Nobody joined yet. The list starts when the plugin is online.",
+    "noMatch": "No player with that nick."
+  },
+  "deliveries": {
+    "empty": "No deliveries yet.",
+    "when": "When",
+    "action": "Action",
+    "player": "Player",
+    "status": "Status",
+    "retry": "Try again",
+    "retried": "Back in the queue on the server's next check.",
+    "statuses": {
+      "pending": "Queued",
+      "sent": "Sent to the server",
+      "done": "Delivered",
+      "failed": "Failed",
+      "expired": "Expired without delivery",
+      "cancelled": "Cancelled"
+    },
+    "source": {
+      "store": "Store",
+      "subscription": "Subscription",
+      "panel": "Panel",
+      "discord": "Discord",
+      "system": "System",
+      "referral": "Referral",
+      "boost": "Boost"
+    }
+  },
+  "settings": {
+    "linkCommand": "Link command in game",
+    "linkCommandHint": "The player types this command in game, gets a code and uses /mc-link on Discord. The server picks up a new name on restart.",
+    "altAccounts": "One Discord can have more than one player",
+    "altAccountsHint": "Off, each Discord links one player only.",
+    "messages": {
+      "link_code": "Message with the code",
+      "link_already": "Message for who already linked",
+      "delivered": "Delivery message for actions without their own text"
+    },
+    "defaults": {
+      "link_code": "Your code is {code}. On Discord, use /mc-link {code}",
+      "link_already": "Your account is already linked to Discord.",
+      "delivered": "Your purchase was delivered."
+    },
+    "messagesHint": "Empty uses the default text. {code} becomes the link code.",
+    "save": "Save",
+    "saved": "Settings saved."
+  }
+}

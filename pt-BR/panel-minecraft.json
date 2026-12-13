@@ -1,0 +1,143 @@
+{
+  "description": "Entrega da loja no jogo, vínculo com o Discord e os jogadores do seu servidor de Minecraft.",
+  "navLabel": "Telas do Minecraft",
+  "loading": "Carregando...",
+  "tabs": {
+    "servers": "Servidores",
+    "actions": "Ações",
+    "players": "Jogadores",
+    "deliveries": "Entregas",
+    "settings": "Ajustes"
+  },
+  "errors": {
+    "generic": "Não deu certo. Tente de novo."
+  },
+  "servers": {
+    "summary": "{count} servidor(es), {online} no ar agora, {players} jogando.",
+    "name": "Servidor",
+    "status": "Situação",
+    "version": "Versão",
+    "players": "Jogadores",
+    "lastSeen": "Último contato",
+    "online": "No ar",
+    "offline": "Fora do ar",
+    "waitingInstall": "Esperando instalar",
+    "offlineMode": "pirata",
+    "newCode": "Novo código",
+    "newCodeHint": "Gera um código pra instalar de novo; o anterior para de valer",
+    "disconnect": "Desconectar",
+    "disconnectTitle": "Desconectar {name}?",
+    "disconnectDescription": "O plugin perde o acesso na próxima conversa com o MRI BOT. Pra voltar, gere um código novo.",
+    "disconnected": "Servidor desconectado.",
+    "addFirst": "Conectar seu servidor",
+    "addAnother": "Adicionar outro servidor",
+    "addHint": "Cada servidor da rede (lobby, skyblock, survival) entra separado. Funciona em Spigot, Paper, Purpur e Folia, do 1.8.8 até a versão atual.",
+    "namePlaceholder": "Ex.: Skyblock",
+    "add": "Adicionar"
+  },
+  "code": {
+    "title": "Instalar no {name}",
+    "step1": "Baixe o plugin ({link}) e coloque o arquivo na pasta {folder} do servidor.",
+    "download": "MRI BOT para Minecraft",
+    "step2": "Reinicie o servidor.",
+    "step3": "No console do servidor, rode:",
+    "copy": "Copiar",
+    "copied": "Comando copiado.",
+    "once": "Este código só aparece agora e vale por 30 dias. Se perder, gere outro.",
+    "close": "Fechar"
+  },
+  "actions": {
+    "intro": "Cada ação é uma lista de comandos de console que o servidor roda quando alguém compra. Use a ação num produto da Loja ou num plano de Assinatura.",
+    "key": "Nome da ação",
+    "keyHint": "Letras, números e _ . : -, sem espaço. É o que aparece na Loja.",
+    "label": "Descrição (opcional)",
+    "commands": "Comandos",
+    "commandsHint": "Um por linha, sem a barra. Dá pra usar:",
+    "when": "Quando roda",
+    "waitsOnline": "Espera o jogador entrar",
+    "runsNow": "Na hora, mesmo offline",
+    "needsOnline": "Esperar o jogador estar online",
+    "needsOnlineHint": "Ligue pra dar item no inventário. VIP, dinheiro e pontos rodam na hora, mesmo com o jogador offline.",
+    "vars": "Valores que mudam por produto",
+    "varKey": "nome",
+    "varLabel": "rótulo",
+    "varType": "Tipo",
+    "typeText": "Texto",
+    "typeNumber": "Número",
+    "varDefault": "padrão",
+    "addVar": "Adicionar valor",
+    "varsHint": "Cada valor vira um campo no produto. Ex.: {days} pra o mesmo VIP vender 30 ou 90 dias.",
+    "notifyTitle": "Título na tela do jogador (opcional)",
+    "notifyMessage": "Mensagem no chat do jogador (opcional)",
+    "servers": "Rodar só nestes servidores",
+    "serversHint": "Nenhum marcado: roda no primeiro servidor que pedir. Marque quando o comando só existe num deles (ex.: a economia do skyblock).",
+    "save": "Salvar ação",
+    "cancel": "Cancelar",
+    "saved": "Ações salvas.",
+    "badKey": "O nome da ação só aceita letras, números e _ . : -.",
+    "noCommand": "Escreva pelo menos um comando.",
+    "remove": "Remover",
+    "removeTitle": "Remover a ação {key}?",
+    "removeDescription": "Produtos que usam esta ação param de entregar até você criar outra com o mesmo nome.",
+    "newTitle": "Nova ação",
+    "custom": "Do zero",
+    "notDetected": "(plugin não encontrado)"
+  },
+  "players": {
+    "search": "Buscar pelo nick",
+    "summary": "{total} jogador(es) já entraram, {linked} com o Discord vinculado.",
+    "name": "Nick",
+    "lastSeen": "Visto por último",
+    "notLinked": "não vinculado",
+    "unlink": "Desvincular",
+    "unlinkTitle": "Desvincular {name}?",
+    "unlinkDescription": "Compras novas feitas com aquele Discord deixam de chegar neste jogador até ele vincular de novo.",
+    "empty": "Ninguém entrou ainda. A lista começa quando o plugin estiver no ar.",
+    "noMatch": "Nenhum jogador com esse nick."
+  },
+  "deliveries": {
+    "empty": "Nenhuma entrega ainda.",
+    "when": "Quando",
+    "action": "Ação",
+    "player": "Jogador",
+    "status": "Situação",
+    "retry": "Tentar de novo",
+    "retried": "Volta pra fila na próxima busca do servidor.",
+    "statuses": {
+      "pending": "Na fila",
+      "sent": "Enviada ao servidor",
+      "done": "Entregue",
+      "failed": "Falhou",
+      "expired": "Venceu sem entregar",
+      "cancelled": "Cancelada"
+    },
+    "source": {
+      "store": "Loja",
+      "subscription": "Assinatura",
+      "panel": "Painel",
+      "discord": "Discord",
+      "system": "Sistema",
+      "referral": "Indicação",
+      "boost": "Boost"
+    }
+  },
+  "settings": {
+    "linkCommand": "Comando de vínculo no jogo",
+    "linkCommandHint": "O jogador digita este comando no jogo, recebe um código e usa /mc-vincular no Discord. O servidor aplica o nome novo ao reiniciar.",
+    "altAccounts": "Um Discord pode ter mais de um jogador",
+    "altAccountsHint": "Desligado, cada Discord vincula um jogador só.",
+    "messages": {
+      "link_code": "Mensagem com o código",
+      "link_already": "Mensagem pra quem já vinculou",
+      "delivered": "Mensagem de entrega sem texto próprio"
+    },
+    "defaults": {
+      "link_code": "Seu código é {code}. No Discord, use /mc-vincular {code}",
+      "link_already": "Sua conta já está vinculada ao Discord.",
+      "delivered": "Sua compra foi entregue."
+    },
+    "messagesHint": "Vazio usa o texto padrão. {code} vira o código de vínculo.",
+    "save": "Salvar",
+    "saved": "Ajustes salvos."
+  }
+}

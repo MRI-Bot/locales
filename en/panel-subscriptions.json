@@ -21,7 +21,8 @@
       "discordRole": "Discord role",
       "discordChannel": "Discord channel access",
       "mtaAction": "Action on the MTA server",
-      "fivemAction": "Action on the FiveM server"
+      "fivemAction": "Action on the FiveM server",
+      "minecraftAction": "Action on the Minecraft server"
     },
     "activate": {
       "title": "When the subscription starts",

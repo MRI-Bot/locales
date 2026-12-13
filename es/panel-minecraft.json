@@ -1,0 +1,143 @@
+{
+  "description": "Entrega de la tienda en el juego, vínculo con Discord y los jugadores de tu servidor de Minecraft.",
+  "navLabel": "Pantallas de Minecraft",
+  "loading": "Cargando...",
+  "tabs": {
+    "servers": "Servidores",
+    "actions": "Acciones",
+    "players": "Jugadores",
+    "deliveries": "Entregas",
+    "settings": "Ajustes"
+  },
+  "errors": {
+    "generic": "No funcionó. Inténtalo de nuevo."
+  },
+  "servers": {
+    "summary": "{count} servidor(es), {online} en línea ahora, {players} jugando.",
+    "name": "Servidor",
+    "status": "Estado",
+    "version": "Versión",
+    "players": "Jugadores",
+    "lastSeen": "Último contacto",
+    "online": "En línea",
+    "offline": "Fuera de línea",
+    "waitingInstall": "Esperando instalación",
+    "offlineMode": "no premium",
+    "newCode": "Nuevo código",
+    "newCodeHint": "Genera un código para instalar de nuevo; el anterior deja de valer",
+    "disconnect": "Desconectar",
+    "disconnectTitle": "¿Desconectar {name}?",
+    "disconnectDescription": "El plugin pierde el acceso la próxima vez que hable con MRI BOT. Para volver, genera un código nuevo.",
+    "disconnected": "Servidor desconectado.",
+    "addFirst": "Conectar tu servidor",
+    "addAnother": "Agregar otro servidor",
+    "addHint": "Cada servidor de la red (lobby, skyblock, survival) se agrega por separado. Funciona en Spigot, Paper, Purpur y Folia, de la 1.8.8 a la versión actual.",
+    "namePlaceholder": "Ej.: Skyblock",
+    "add": "Agregar"
+  },
+  "code": {
+    "title": "Instalar en {name}",
+    "step1": "Descarga el plugin ({link}) y pon el archivo en la carpeta {folder} del servidor.",
+    "download": "MRI BOT para Minecraft",
+    "step2": "Reinicia el servidor.",
+    "step3": "En la consola del servidor, ejecuta:",
+    "copy": "Copiar",
+    "copied": "Comando copiado.",
+    "once": "Este código solo aparece ahora y vale 30 días. Si lo pierdes, genera otro.",
+    "close": "Cerrar"
+  },
+  "actions": {
+    "intro": "Cada acción es una lista de comandos de consola que el servidor ejecuta cuando alguien compra. Usa la acción en un producto de la Tienda o en un plan de Suscripción.",
+    "key": "Nombre de la acción",
+    "keyHint": "Letras, números y _ . : -, sin espacios. Es lo que aparece en la Tienda.",
+    "label": "Descripción (opcional)",
+    "commands": "Comandos",
+    "commandsHint": "Uno por línea, sin la barra. Puedes usar:",
+    "when": "Cuándo se ejecuta",
+    "waitsOnline": "Espera a que el jugador entre",
+    "runsNow": "Al instante, aunque esté desconectado",
+    "needsOnline": "Esperar a que el jugador esté en línea",
+    "needsOnlineHint": "Actívalo para dar un ítem en el inventario. VIP, dinero y puntos se ejecutan al instante, aunque el jugador esté desconectado.",
+    "vars": "Valores que cambian por producto",
+    "varKey": "nombre",
+    "varLabel": "etiqueta",
+    "varType": "Tipo",
+    "typeText": "Texto",
+    "typeNumber": "Número",
+    "varDefault": "por defecto",
+    "addVar": "Agregar valor",
+    "varsHint": "Cada valor se vuelve un campo en el producto. Ej.: {days} para que el mismo VIP venda 30 o 90 días.",
+    "notifyTitle": "Título en la pantalla del jugador (opcional)",
+    "notifyMessage": "Mensaje en el chat del jugador (opcional)",
+    "servers": "Ejecutar solo en estos servidores",
+    "serversHint": "Ninguno marcado: se ejecuta en el primer servidor que lo pida. Márcalo cuando el comando solo existe en uno de ellos (ej.: la economía del skyblock).",
+    "save": "Guardar acción",
+    "cancel": "Cancelar",
+    "saved": "Acciones guardadas.",
+    "badKey": "El nombre de la acción solo acepta letras, números y _ . : -.",
+    "noCommand": "Escribe al menos un comando.",
+    "remove": "Quitar",
+    "removeTitle": "¿Quitar la acción {key}?",
+    "removeDescription": "Los productos que usan esta acción dejan de entregar hasta que crees otra con el mismo nombre.",
+    "newTitle": "Nueva acción",
+    "custom": "Desde cero",
+    "notDetected": "(plugin no encontrado)"
+  },
+  "players": {
+    "search": "Buscar por nick",
+    "summary": "{total} jugador(es) ya entraron, {linked} con Discord vinculado.",
+    "name": "Nick",
+    "lastSeen": "Visto por última vez",
+    "notLinked": "sin vincular",
+    "unlink": "Desvincular",
+    "unlinkTitle": "¿Desvincular a {name}?",
+    "unlinkDescription": "Las compras nuevas hechas con ese Discord dejan de llegar a este jugador hasta que vuelva a vincular.",
+    "empty": "Nadie entró todavía. La lista empieza cuando el plugin esté en línea.",
+    "noMatch": "Ningún jugador con ese nick."
+  },
+  "deliveries": {
+    "empty": "Ninguna entrega todavía.",
+    "when": "Cuándo",
+    "action": "Acción",
+    "player": "Jugador",
+    "status": "Estado",
+    "retry": "Intentar de nuevo",
+    "retried": "Vuelve a la cola en la próxima consulta del servidor.",
+    "statuses": {
+      "pending": "En cola",
+      "sent": "Enviada al servidor",
+      "done": "Entregada",
+      "failed": "Falló",
+      "expired": "Venció sin entregar",
+      "cancelled": "Cancelada"
+    },
+    "source": {
+      "store": "Tienda",
+      "subscription": "Suscripción",
+      "panel": "Panel",
+      "discord": "Discord",
+      "system": "Sistema",
+      "referral": "Referido",
+      "boost": "Boost"
+    }
+  },
+  "settings": {
+    "linkCommand": "Comando de vínculo en el juego",
+    "linkCommandHint": "El jugador escribe este comando en el juego, recibe un código y usa /mc-vincular en Discord. El servidor aplica el nombre nuevo al reiniciar.",
+    "altAccounts": "Un Discord puede tener más de un jugador",
+    "altAccountsHint": "Desactivado, cada Discord vincula un solo jugador.",
+    "messages": {
+      "link_code": "Mensaje con el código",
+      "link_already": "Mensaje para quien ya vinculó",
+      "delivered": "Mensaje de entrega para acciones sin texto propio"
+    },
+    "defaults": {
+      "link_code": "Tu código es {code}. En Discord, usa /mc-vincular {code}",
+      "link_already": "Tu cuenta ya está vinculada a Discord.",
+      "delivered": "Tu compra fue entregada."
+    },
+    "messagesHint": "Vacío usa el texto por defecto. {code} se vuelve el código de vínculo.",
+    "save": "Guardar",
+    "saved": "Ajustes guardados."
+  }
+}
