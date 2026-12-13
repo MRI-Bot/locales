@@ -141,6 +141,14 @@
       "label": "FiveM: change settings",
       "description": "Allows changing linking, entry, nickname, role actions, ACE permissions and status panels. Can grant admin power in game. Do not give it to the key that lives in server.cfg."
     },
+    "minecraft_config_read": {
+      "label": "Minecraft: view servers and settings",
+      "description": "Lets the key read connected servers, delivery actions, settings, players and the delivery history."
+    },
+    "minecraft_config_write": {
+      "label": "Minecraft: change servers and settings",
+      "description": "Lets the key add and disconnect servers, create activation codes, change actions (console commands in game), settings, unlink players and resend deliveries."
+    },
     "mta": {
       "label": "MTA",
       "description": "Allows linking and role verification on the MTA server"
