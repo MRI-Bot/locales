@@ -1199,6 +1199,7 @@
     "linkCodeNotFound": "Code not found. Check what showed in game.",
     "linkCodeUsed": "This code was already used.",
     "playerAlreadyLinked": "This player is already linked to another Discord account.",
+    "pluginUnavailable": "Plugin unavailable right now. Try again in a moment.",
     "serverDisabled": "This server is turned off in the panel.",
     "serverKeyUnreadable": "Could not read this server key. Create another code in the panel.",
     "serverNotFound": "Minecraft server not found.",

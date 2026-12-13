@@ -44,7 +44,8 @@
     "copy": "Copy",
     "copied": "Command copied.",
     "once": "This code only shows now and lasts 30 days. If you lose it, create another.",
-    "close": "Close"
+    "close": "Close",
+    "downloadError": "Could not download the plugin. Try again."
   },
   "actions": {
     "intro": "Each action is a list of console commands the server runs when someone buys. Use the action in a Store product or a Subscription plan.",

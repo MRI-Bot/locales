@@ -44,7 +44,8 @@
     "copy": "Copiar",
     "copied": "Comando copiado.",
     "once": "Este código só aparece agora e vale por 30 dias. Se perder, gere outro.",
-    "close": "Fechar"
+    "close": "Fechar",
+    "downloadError": "Não deu pra baixar o plugin. Tente de novo."
   },
   "actions": {
     "intro": "Cada ação é uma lista de comandos de console que o servidor roda quando alguém compra. Use a ação num produto da Loja ou num plano de Assinatura.",
