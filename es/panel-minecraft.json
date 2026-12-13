@@ -124,7 +124,7 @@
   },
   "settings": {
     "linkCommand": "Comando de vínculo en el juego",
-    "linkCommandHint": "El jugador escribe este comando en el juego, recibe un código y usa /mc-vincular en Discord. El servidor aplica el nombre nuevo al reiniciar.",
+    "linkCommandHint": "El jugador escribe este comando en el juego, recibe un código y usa /vincular en Discord. El servidor aplica el nombre nuevo al reiniciar.",
     "altAccounts": "Un Discord puede tener más de un jugador",
     "altAccountsHint": "Desactivado, cada Discord vincula un solo jugador.",
     "messages": {
@@ -133,7 +133,7 @@
       "delivered": "Mensaje de entrega para acciones sin texto propio"
     },
     "defaults": {
-      "link_code": "Tu código es {code}. En Discord, usa /mc-vincular {code}",
+      "link_code": "Tu código es {code}. En Discord, usa /vincular {code}",
       "link_already": "Tu cuenta ya está vinculada a Discord.",
       "delivered": "Tu compra fue entregada."
     },
