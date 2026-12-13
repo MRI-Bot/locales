@@ -719,6 +719,16 @@
     "name": "store",
     "description": "Opens the store menu (admin)."
   },
+  "mc_vincular": {
+    "name": "mc-link",
+    "description": "Links your Discord account to Minecraft with the code shown in game.",
+    "options": {
+      "code": {
+        "name": "code",
+        "description": "4 character code shown in game"
+      }
+    }
+  },
   "membercount": {
     "name": "membercount",
     "description": "Shows the server's member count"

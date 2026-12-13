@@ -84,6 +84,7 @@
     "music_file": "Music file",
     "mta_action": "MTA action",
     "fivem_action": "FiveM action",
+    "minecraft_action": "Minecraft action",
     "custom": "Custom"
   },
   "sales": {
@@ -476,6 +477,7 @@
       "music_file": "Music file (WAV + preview)",
       "mta_action": "Action on the MTA server",
       "fivem_action": "Action on the FiveM server",
+      "minecraft_action": "Command on the Minecraft server",
       "custom": "Manual delivery (done by the staff)",
       "license_key": "Key or account (stock of lines)",
       "discord_message": "Message in a Discord channel",
@@ -533,6 +535,10 @@
       "fivem_action": {
         "label": "FiveM item",
         "hint": "VIP, car, money or item in game"
+      },
+      "minecraft_action": {
+        "label": "Item in Minecraft",
+        "hint": "VIP, money, points or an item in game"
       },
       "mta_action": {
         "label": "MTA item",

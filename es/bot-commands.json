@@ -719,6 +719,16 @@
     "name": "tienda",
     "description": "Abre el menú de la tienda (admin)."
   },
+  "mc_vincular": {
+    "name": "mc-vincular",
+    "description": "Vincula tu cuenta de Discord a Minecraft con el código que aparece en el juego.",
+    "options": {
+      "code": {
+        "name": "code",
+        "description": "Código de 4 caracteres que aparece en el juego"
+      }
+    }
+  },
   "membercount": {
     "name": "miembros",
     "description": "Muestra la cantidad de miembros del servidor"

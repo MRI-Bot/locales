@@ -268,6 +268,10 @@
     "gameIdLabel": "ID do personagem no servidor",
     "gameIdPlaceholder": "Ex.: 1234 ou ABC12345",
     "gameIdHint": "É o passaporte ou o citizenid que aparece no jogo. A compra chega quando você entrar com esse personagem.",
+    "noDiscordMinecraft": "Não usa Discord? Compre pelo seu nick no Minecraft",
+    "mcNickLabel": "Seu nick no Minecraft",
+    "mcNickPlaceholder": "Ex.: Steve",
+    "mcNickHint": "Do jeito que aparece no jogo. Jogador Bedrock usa o nick com o ponto na frente. A compra chega quando você entrar no servidor.",
     "secureGame": "{provider, select, mp {Pagamento seguro via Mercado Pago} stripe {Pagamento seguro via Stripe} other {Pagamento seguro}} · entrega automática no jogo.",
     "viewDetails": "Ver detalhes do produto"
   },

@@ -21,7 +21,8 @@
       "discordRole": "Cargo Discord",
       "discordChannel": "Acesso a canal Discord",
       "mtaAction": "Ação no servidor MTA",
-      "fivemAction": "Ação no servidor FiveM"
+      "fivemAction": "Ação no servidor FiveM",
+      "minecraftAction": "Ação no servidor Minecraft"
     },
     "activate": {
       "title": "Ao começar a assinatura",

@@ -1,0 +1,9 @@
+{
+  "unknownFailure": "Falha desconhecida.",
+  "link": {
+    "guildOnly": "Use este comando dentro do servidor onde o Minecraft está configurado.",
+    "doneTitle": "Conta vinculada",
+    "done": "Sua conta do Discord foi vinculada ao jogador **{name}**. As compras feitas com este Discord chegam nele.",
+    "failedTitle": "Não consegui vincular"
+  }
+}
