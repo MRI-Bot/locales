@@ -246,7 +246,7 @@
       "categoryNotFound": "Categoria não encontrada.",
       "invalidChannelType": "Tipo de canal inválido.",
       "managedRole": "Cargo de integração ou bot: o Discord não deixa editar.",
-      "missingPermission": "O bot não tem permissão para {action, select, createRole {criar o cargo} editRole {editar o cargo} createChannel {criar o canal} editChannel {editar o canal} other {mudar as permissões do canal}}. Dê ao MRI BOT \"Gerenciar cargos\" e \"Gerenciar canais\" e coloque o cargo dele acima dos cargos que ele vai mexer.",
+      "missingPermission": "O bot não tem permissão para {action, select, createRole {criar o cargo} editRole {editar o cargo} createChannel {criar o canal} editChannel {editar o canal} editServer {mudar o perfil do servidor} other {mudar as permissões do canal}}. Dê ao MRI BOT \"Gerenciar cargos\", \"Gerenciar canais\" e \"Gerenciar servidor\" e coloque o cargo dele acima dos cargos que ele vai mexer.",
       "nestedCategory": "Categoria não fica dentro de outra categoria.",
       "protectedRole": "Esse cargo tem permissões de administração. Mude as permissões dele direto no Discord.",
       "roleIdNotFound": "Cargo {roleId} não encontrado.",
