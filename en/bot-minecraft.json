@@ -1,7 +1,6 @@
 {
   "unknownFailure": "Unknown failure.",
   "link": {
-    "guildOnly": "Use this command in the server where Minecraft is set up.",
     "doneTitle": "Account linked",
     "done": "Your Discord account is now linked to **{name}**. Purchases made with this Discord reach that player.",
     "failedTitle": "Could not link"
