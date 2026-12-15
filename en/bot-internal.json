@@ -121,6 +121,7 @@
     "subscriptionEnded": "Subscription cancelled/expired",
     "saleRefunded": "Sale refunded",
     "botIdentity": "Per-server bot identity from the dashboard",
-    "clockinDuty": "Clock-in — on-duty role"
+    "clockinDuty": "Clock-in — on-duty role",
+    "minecraftLinked": "Minecraft account linked"
   }
 }

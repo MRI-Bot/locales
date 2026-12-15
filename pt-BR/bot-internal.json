@@ -121,6 +121,7 @@
     "subscriptionEnded": "Subscription cancelada/expirada",
     "saleRefunded": "Venda estornada",
     "botIdentity": "Bot identity per-server via painel",
-    "clockinDuty": "Bater Ponto — cargo em serviço"
+    "clockinDuty": "Bater Ponto — cargo em serviço",
+    "minecraftLinked": "Conta do Minecraft vinculada"
   }
 }

@@ -139,6 +139,9 @@
     },
     "messagesHint": "Vacío usa el texto por defecto. {code} se vuelve el código de vínculo.",
     "save": "Guardar",
-    "saved": "Ajustes guardados."
+    "saved": "Ajustes guardados.",
+    "linkedRole": "Rol de quien vincula",
+    "linkedRoleNone": "Ninguno",
+    "linkedRoleHint": "Quien usa /vincular recibe este rol al instante y lo pierde al desvincular. Al guardar, los ya vinculados también lo reciben."
   }
 }
