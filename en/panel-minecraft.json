@@ -139,6 +139,9 @@
     },
     "messagesHint": "Empty uses the default text. {code} becomes the link code.",
     "save": "Save",
-    "saved": "Settings saved."
+    "saved": "Settings saved.",
+    "linkedRole": "Linked members role",
+    "linkedRoleNone": "None",
+    "linkedRoleHint": "Whoever runs /vincular gets this role right away and loses it on unlink. On save, members already linked get it too."
   }
 }

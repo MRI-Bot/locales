@@ -121,6 +121,7 @@
     "subscriptionEnded": "Suscripción cancelada/vencida",
     "saleRefunded": "Venta reembolsada",
     "botIdentity": "Identidad del bot por servidor desde el panel",
-    "clockinDuty": "Fichar — rol en servicio"
+    "clockinDuty": "Fichar — rol en servicio",
+    "minecraftLinked": "Cuenta de Minecraft vinculada"
   }
 }

@@ -139,6 +139,9 @@
     },
     "messagesHint": "Vazio usa o texto padrão. {code} vira o código de vínculo.",
     "save": "Salvar",
-    "saved": "Ajustes salvos."
+    "saved": "Ajustes salvos.",
+    "linkedRole": "Cargo de quem vincula",
+    "linkedRoleNone": "Nenhum",
+    "linkedRoleHint": "Quem usa o /vincular ganha esse cargo na hora e perde ao desvincular. Ao salvar, quem já está vinculado também recebe."
   }
 }
