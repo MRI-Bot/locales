@@ -181,6 +181,7 @@
     "timeoutPlaceholder": "ej.: 600",
     "deleteMessage": "Borrar el mensaje",
     "dmUser": "Avisar al autor por DM",
+    "applyToAdmins": "Aplicar también al equipo (admins y moderadores)",
     "warnMessage": "Mensaje de aviso (opcional)",
     "warnPlaceholder": "Vacío = aviso predeterminado.",
     "exemptChannels": "Canales exentos",
