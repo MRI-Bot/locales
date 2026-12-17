@@ -181,6 +181,7 @@
     "timeoutPlaceholder": "e.g. 600",
     "deleteMessage": "Delete the message",
     "dmUser": "Notify the author by DM",
+    "applyToAdmins": "Also apply to staff (admins and moderators)",
     "warnMessage": "Warning message (optional)",
     "warnPlaceholder": "Empty = default warning.",
     "exemptChannels": "Exempt channels",
