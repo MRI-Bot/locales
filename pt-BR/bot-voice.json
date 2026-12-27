@@ -71,6 +71,10 @@
     "ownerLeftBeforeMove": "Dono saiu antes de ser movido",
     "empty": "Canal temporário vazio",
     "reconcileEmpty": "Reconciliação: canal temporário vazio no restart",
-    "sweepEmpty": "Sweep: canal temporário vazio"
+    "sweepEmpty": "Sweep: canal temporário vazio",
+    "exclusive": "Canal de voz exclusivo por cargo"
+  },
+  "exclusive": {
+    "default": "🔒 O canal de voz **{channel}** do **{server}** é exclusivo para alguns cargos, então você foi desconectado dele. Se quiser entrar, fale com a equipe do servidor."
   }
 }

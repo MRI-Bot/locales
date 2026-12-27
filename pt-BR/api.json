@@ -1702,6 +1702,16 @@
     "userNotInGuild": "Esse usuário não está no servidor."
   },
   "voice": {
+    "exclusiveButtonInvalid": "Cada botão precisa de um texto (até 80 letras) e um link começando com https://.",
+    "exclusiveButtons": "Use no máximo {max} botões.",
+    "exclusiveChannel": "Escolha o canal de voz.",
+    "exclusiveCooldown": "O intervalo entre avisos precisa ficar entre 0 e {max} horas.",
+    "exclusiveDuplicate": "Esse canal já é exclusivo. Edite o que já existe.",
+    "exclusiveIsHub": "Esse canal é um hub de canais temporários. Escolha outro.",
+    "exclusiveMessage": "A mensagem pode ter até {max} letras.",
+    "exclusiveNotFound": "Canal exclusivo não encontrado.",
+    "exclusiveRoles": "Escolha pelo menos um cargo que pode entrar.",
+    "exclusiveRolesInvalid": "Lista de cargos inválida (máximo de {max}).",
     "guildNotFound": "Guild não encontrada."
   },
   "voicePkg": {

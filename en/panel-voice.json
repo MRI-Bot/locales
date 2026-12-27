@@ -1,10 +1,11 @@
 {
   "title": "Voice",
-  "description": "Temporary voice channels (join-to-create) in {guild}.",
+  "description": "Temporary voice channels and role-exclusive channels in {guild}.",
   "navLabel": "Voice screens",
   "tabs": {
     "hubs": "Hubs",
     "active": "Active",
+    "exclusive": "Exclusive",
     "howItWorks": "How it works"
   },
   "howItWorks": {
@@ -65,5 +66,41 @@
     "panelChannelPlaceholder": "Select a text channel",
     "enabled": "Hub active",
     "saving": "Saving…"
+  },
+  "exclusive": {
+    "loadFailed": "Could not load the exclusive channels.",
+    "intro": "Voice channels for some roles only. Anyone without the role is disconnected and gets a message explaining why.",
+    "new": "New exclusive channel",
+    "emptyTitle": "No exclusive channels",
+    "emptyText": "Keep a voice channel for VIPs or supporters and show people how to get access.",
+    "off": "Off",
+    "removeTitle": "Remove {channel} from the exclusive channels?",
+    "removeText": "The channel stays locked on Discord: only the chosen roles can join. To open it to everyone, change the channel permissions.",
+    "removed": "Exclusive channel removed.",
+    "removeFailed": "Could not remove the exclusive channel.",
+    "editTitle": "Edit exclusive channel",
+    "dialogText": "When you save, the bot adjusts the channel permissions: anyone can click it, but those without the role are disconnected right away.",
+    "channel": "Voice channel",
+    "channelSample": "channel",
+    "roles": "Roles that can join",
+    "rolesHint": "Include your team roles too. Administrators can always join.",
+    "message": "Message for who was turned away",
+    "messageHint": "Sent by DM. If their DMs are closed, it shows in the channel chat for 1 minute. You can use '{user}', '{server}' and '{channel}'.",
+    "defaultMessage": "🔒 The voice channel **'{channel}'** in **'{server}'** is exclusive to some roles, so you were disconnected from it. If you would like to join, talk to the server team.",
+    "buttons": "Message buttons (optional)",
+    "buttonLabel": "Button text",
+    "buttonUrl": "Button link",
+    "addButton": "Add button",
+    "cooldown": "Repeat the message after (hours)",
+    "cooldownHint": "Before that, whoever insists is only disconnected. Use 0 to message every time.",
+    "staffMove": "Accept people moved by the team",
+    "staffMoveHint": "Anyone dragged into the channel stays and can speak until they leave. The bot needs \"View Audit Log\".",
+    "enabled": "Exclusive channel on",
+    "enabledHint": "When off, the channel stays locked and nobody gets a message.",
+    "errorChannel": "Choose the voice channel.",
+    "errorRoles": "Choose at least one role.",
+    "saved": "Exclusive channel saved.",
+    "savedNoPermission": "Saved, but the bot could not adjust the channel permissions. Give it \"Manage Permissions\", \"Move Members\", \"Connect\", \"Speak\" and \"Video\" on that channel and save again.",
+    "saveFailed": "Could not save the exclusive channel."
   }
 }

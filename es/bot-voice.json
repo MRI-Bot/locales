@@ -71,6 +71,10 @@
     "ownerLeftBeforeMove": "El dueño salió antes de ser movido",
     "empty": "Canal temporal vacío",
     "reconcileEmpty": "Reconciliación: canal temporal vacío al reiniciar",
-    "sweepEmpty": "Limpieza: canal temporal vacío"
+    "sweepEmpty": "Limpieza: canal temporal vacío",
+    "exclusive": "Canal de voz exclusivo por rol"
+  },
+  "exclusive": {
+    "default": "🔒 El canal de voz **{channel}** de **{server}** es exclusivo para algunos roles, así que te desconectamos de él. Si quieres entrar, habla con el equipo del servidor."
   }
 }
