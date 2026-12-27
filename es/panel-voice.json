@@ -1,10 +1,11 @@
 {
   "title": "Voz",
-  "description": "Canales de voz temporales (join-to-create) en {guild}.",
+  "description": "Canales de voz temporales y canales exclusivos por rol en {guild}.",
   "navLabel": "Pantallas de Voz",
   "tabs": {
     "hubs": "Hubs",
     "active": "Activos",
+    "exclusive": "Exclusivos",
     "howItWorks": "Cómo funciona"
   },
   "howItWorks": {
@@ -65,5 +66,41 @@
     "panelChannelPlaceholder": "Selecciona un canal de texto",
     "enabled": "Hub activo",
     "saving": "Guardando…"
+  },
+  "exclusive": {
+    "loadFailed": "No se pudieron cargar los canales exclusivos.",
+    "intro": "Canales de voz solo para algunos roles. Quien no tiene el rol es desconectado y recibe un mensaje que explica el motivo.",
+    "new": "Nuevo canal exclusivo",
+    "emptyTitle": "Ningún canal exclusivo",
+    "emptyText": "Reserva un canal de voz para VIP o colaboradores y muestra cómo conseguir acceso.",
+    "off": "Apagado",
+    "removeTitle": "¿Quitar {channel} de los exclusivos?",
+    "removeText": "El canal queda cerrado en Discord: solo entran los roles elegidos. Para abrirlo a todos, cambia los permisos del canal.",
+    "removed": "Canal exclusivo eliminado.",
+    "removeFailed": "No se pudo eliminar el canal exclusivo.",
+    "editTitle": "Editar canal exclusivo",
+    "dialogText": "Al guardar, el bot ajusta los permisos del canal: cualquiera puede hacer clic, pero quien no tiene el rol es desconectado al momento.",
+    "channel": "Canal de voz",
+    "channelSample": "canal",
+    "roles": "Roles que pueden entrar",
+    "rolesHint": "Incluye también los roles de tu equipo. Los administradores siempre entran.",
+    "message": "Mensaje para quien no pudo entrar",
+    "messageHint": "Se envía por privado. Si el privado está cerrado, aparece en el chat del canal durante 1 minuto. Puedes usar '{user}', '{server}' y '{channel}'.",
+    "defaultMessage": "🔒 El canal de voz **'{channel}'** de **'{server}'** es exclusivo para algunos roles, así que te desconectamos de él. Si quieres entrar, habla con el equipo del servidor.",
+    "buttons": "Botones del mensaje (opcional)",
+    "buttonLabel": "Texto del botón",
+    "buttonUrl": "Enlace del botón",
+    "addButton": "Añadir botón",
+    "cooldown": "Repetir el aviso después de (horas)",
+    "cooldownHint": "Antes de eso, quien insista solo es desconectado. Usa 0 para avisar siempre.",
+    "staffMove": "Aceptar a quien mueva el equipo",
+    "staffMoveHint": "Quien sea movido al canal se queda y puede hablar hasta salir. El bot necesita \"Ver el registro de auditoría\".",
+    "enabled": "Canal exclusivo activado",
+    "enabledHint": "Desactivado, el canal queda cerrado y nadie recibe mensajes.",
+    "errorChannel": "Elige el canal de voz.",
+    "errorRoles": "Elige al menos un rol.",
+    "saved": "Canal exclusivo guardado.",
+    "savedNoPermission": "Guardado, pero el bot no pudo ajustar los permisos del canal. Dale \"Gestionar permisos\", \"Mover miembros\", \"Conectar\", \"Hablar\" y \"Vídeo\" en ese canal y guarda de nuevo.",
+    "saveFailed": "No se pudo guardar el canal exclusivo."
   }
 }

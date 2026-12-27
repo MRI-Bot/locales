@@ -71,6 +71,10 @@
     "ownerLeftBeforeMove": "Owner left before being moved",
     "empty": "Empty temporary channel",
     "reconcileEmpty": "Reconciliation: empty temporary channel on restart",
-    "sweepEmpty": "Sweep: empty temporary channel"
+    "sweepEmpty": "Sweep: empty temporary channel",
+    "exclusive": "Role-exclusive voice channel"
+  },
+  "exclusive": {
+    "default": "🔒 The voice channel **{channel}** in **{server}** is exclusive to some roles, so you were disconnected from it. If you would like to join, talk to the server team."
   }
 }

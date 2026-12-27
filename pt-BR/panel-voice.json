@@ -1,10 +1,11 @@
 {
   "title": "Voz",
-  "description": "Canais de voz temporários (join-to-create) em {guild}.",
+  "description": "Canais de voz temporários e canais exclusivos por cargo em {guild}.",
   "navLabel": "Telas de Voz",
   "tabs": {
     "hubs": "Hubs",
     "active": "Ativos",
+    "exclusive": "Exclusivos",
     "howItWorks": "Como funciona"
   },
   "howItWorks": {
@@ -65,5 +66,41 @@
     "panelChannelPlaceholder": "Selecione um canal de texto",
     "enabled": "Hub ativo",
     "saving": "Salvando…"
+  },
+  "exclusive": {
+    "loadFailed": "Falha ao carregar os canais exclusivos.",
+    "intro": "Canais de voz só para alguns cargos. Quem não tem o cargo é desconectado e recebe uma mensagem explicando o motivo.",
+    "new": "Novo canal exclusivo",
+    "emptyTitle": "Nenhum canal exclusivo",
+    "emptyText": "Reserve um canal de voz para VIPs ou apoiadores e mostre como conseguir acesso.",
+    "off": "Desligado",
+    "removeTitle": "Remover {channel} dos exclusivos?",
+    "removeText": "O canal fica trancado no Discord: só os cargos escolhidos conseguem entrar. Para abrir para todos, mude as permissões do canal.",
+    "removed": "Canal exclusivo removido.",
+    "removeFailed": "Falha ao remover o canal exclusivo.",
+    "editTitle": "Editar canal exclusivo",
+    "dialogText": "Ao salvar, o bot ajusta as permissões do canal: qualquer pessoa consegue clicar, mas quem não tem o cargo é desconectado na hora.",
+    "channel": "Canal de voz",
+    "channelSample": "canal",
+    "roles": "Cargos que podem entrar",
+    "rolesHint": "Inclua também os cargos da sua equipe. Administradores sempre entram.",
+    "message": "Mensagem para quem foi barrado",
+    "messageHint": "Vai no privado. Se o privado estiver fechado, aparece no chat do canal por 1 minuto. Você pode usar '{user}', '{server}' e '{channel}'.",
+    "defaultMessage": "🔒 O canal de voz **'{channel}'** do **'{server}'** é exclusivo para alguns cargos, então você foi desconectado dele. Se quiser entrar, fale com a equipe do servidor.",
+    "buttons": "Botões da mensagem (opcional)",
+    "buttonLabel": "Texto do botão",
+    "buttonUrl": "Link do botão",
+    "addButton": "Adicionar botão",
+    "cooldown": "Repetir o aviso depois de (horas)",
+    "cooldownHint": "Antes disso, quem insistir é só desconectado. Use 0 para avisar sempre.",
+    "staffMove": "Aceitar quem a equipe mover",
+    "staffMoveHint": "Quem for puxado para o canal fica e pode falar até sair. O bot precisa de \"Ver registro de auditoria\".",
+    "enabled": "Canal exclusivo ligado",
+    "enabledHint": "Desligado, o canal fica trancado e ninguém recebe mensagem.",
+    "errorChannel": "Escolha o canal de voz.",
+    "errorRoles": "Escolha pelo menos um cargo.",
+    "saved": "Canal exclusivo salvo.",
+    "savedNoPermission": "Salvo, mas o bot não conseguiu ajustar as permissões do canal. Dê a ele \"Gerenciar permissões\", \"Mover membros\", \"Conectar\", \"Falar\" e \"Vídeo\" nesse canal e salve de novo.",
+    "saveFailed": "Falha ao salvar o canal exclusivo."
   }
 }
