@@ -75,6 +75,7 @@
     "exclusive": "Role-exclusive voice channel"
   },
   "exclusive": {
+    "threadName": "Access to {channel}",
     "default": "🔒 The voice channel **{channel}** in **{server}** is exclusive to some roles, so you were disconnected from it. If you would like to join, talk to the server team."
   }
 }
