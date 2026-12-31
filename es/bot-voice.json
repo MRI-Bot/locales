@@ -75,6 +75,7 @@
     "exclusive": "Canal de voz exclusivo por rol"
   },
   "exclusive": {
+    "threadName": "Acceso al canal {channel}",
     "default": "🔒 El canal de voz **{channel}** de **{server}** es exclusivo para algunos roles, así que te desconectamos de él. Si quieres entrar, habla con el equipo del servidor."
   }
 }

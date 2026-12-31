@@ -75,6 +75,7 @@
     "exclusive": "Canal de voz exclusivo por cargo"
   },
   "exclusive": {
+    "threadName": "Acesso ao canal {channel}",
     "default": "🔒 O canal de voz **{channel}** do **{server}** é exclusivo para alguns cargos, então você foi desconectado dele. Se quiser entrar, fale com a equipe do servidor."
   }
 }
